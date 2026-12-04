@@ -13,7 +13,7 @@
       --paper: #ffffff;
       --ink: #121212;
       --ink-muted: #585854;
-      --ink-soft: #878780;
+      --ink-soft: #686862;
       --line: #e2e2dc;
       --line-strong: #c4c4bc;
       --dark: #141413;
@@ -391,6 +391,19 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition: none !important; }
     }
+
+    /* Mobile QA: readable copy and comfortable touch targets. */
+    body { word-break: keep-all; overflow-wrap: anywhere; }
+    a, button, summary, input, select { min-height: 44px; }
+    a { align-content: center; }
+    a:not(.work-card) { display: inline-flex; align-items: center; }
+    button, summary { touch-action: manipulation; }
+    :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+    @media (max-width: 600px) {
+      pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+    }
+
+    body { font-variant-numeric: lining-nums; }
   </style>
 </head>
 <body>
@@ -427,8 +440,8 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <h2 class="sec-title">업종별 3종씩, 전부 다른 구조로 설계했습니다</h2>
-            <p class="sec-desc">아래 9개 가상 업체 샘플은 레이아웃, 색감, 타이포, 가격 계산 기능까지 모두 다르게 제작했습니다.</p>
+            <h2 class="sec-title">우리 가게에 필요한 기능을 직접 확인해 보세요</h2>
+            <p class="sec-desc">뷰티·헬스·생활 업종의 가상 업체 샘플 9종입니다. 메뉴 선택부터 가격 확인까지 직접 눌러보세요.</p>
           </div>
           <div class="filter-bar" role="group" aria-label="업종 필터">
             <button class="filter-btn" aria-pressed="true" data-cat="all">전체 (9)</button>
@@ -444,9 +457,9 @@
             <div class="work-thumb"><img src="img/beauty-space.jpg" alt="모루 스킨 스튜디오 샘플"></div>
             <div class="work-body">
               <div>
-                <div class="work-top"><span class="work-cat">뷰티 · 피부관리실</span><span class="work-style">다크 스플릿</span></div>
+                <div class="work-top"><span class="work-cat">뷰티 · 피부관리실</span><span class="work-style">고민별 메뉴</span></div>
                 <h3 class="work-name">모루 스킨 스튜디오</h3>
-                <p class="work-desc">50/50 풀블리드 분할 히어로 + 피부 고민별 1회 정찰가 필터.</p>
+                <p class="work-desc">피부 고민별로 관리 메뉴와 1회 가격을 골라볼 수 있어요.</p>
               </div>
               <div class="work-foot"><span>직접 열어보기</span><span>→</span></div>
             </div>
@@ -456,9 +469,9 @@
             <div class="work-thumb"><img src="img/beauty-nail.jpg" alt="소요 네일 샘플"></div>
             <div class="work-body">
               <div>
-                <div class="work-top"><span class="work-cat">뷰티 · 1인 네일샵</span><span class="work-style">매거진 룩북</span></div>
+                <div class="work-top"><span class="work-cat">뷰티 · 1인 네일샵</span><span class="work-style">아트 사진·가격</span></div>
                 <h3 class="work-name">소요 네일</h3>
-                <p class="work-desc">잡지 커버형 헤더 + 이달의 아트·케어·제거 투명 가격표.</p>
+                <p class="work-desc">이달의 아트 사진과 케어·제거 비용을 한곳에서 확인해요.</p>
               </div>
               <div class="work-foot"><span>직접 열어보기</span><span>→</span></div>
             </div>
@@ -468,9 +481,9 @@
             <div class="work-thumb"><img src="img/beauty-hair.jpg" alt="결 헤어 아틀리에 샘플"></div>
             <div class="work-body">
               <div>
-                <div class="work-top"><span class="work-cat">뷰티 · 1인 헤어살롱</span><span class="work-style">모노크롬 그리드</span></div>
+                <div class="work-top"><span class="work-cat">뷰티 · 1인 헤어살롱</span><span class="work-style">기장별 견적</span></div>
                 <h3 class="work-name">결 헤어 아틀리에</h3>
-                <p class="work-desc">스위스 모노크롬 그리드 + 기장별(숏/미디엄/롱) 실시간 가격표.</p>
+                <p class="work-desc">머리 길이와 시술을 고르면 예상 금액과 시간이 계산돼요.</p>
               </div>
               <div class="work-foot"><span>직접 열어보기</span><span>→</span></div>
             </div>
@@ -481,9 +494,9 @@
             <div class="work-thumb"><img src="img/health-hero.jpg" alt="결 프라이빗 필라테스 샘플"></div>
             <div class="work-body">
               <div>
-                <div class="work-top"><span class="work-cat">헬스 · 기구 필라테스</span><span class="work-style">센터 모놀리스</span></div>
+                <div class="work-top"><span class="work-cat">헬스 · 기구 필라테스</span><span class="work-style">개인·듀엣 비교</span></div>
                 <h3 class="work-name">결 프라이빗 필라테스</h3>
-                <p class="work-desc">초보자 50분 첫 체험 타임라인 + 1:1·2:1 수강료 전환 표.</p>
+                <p class="work-desc">첫 체험 과정을 미리 보고, 개인·듀엣 수강료를 비교해요.</p>
               </div>
               <div class="work-foot"><span>직접 열어보기</span><span>→</span></div>
             </div>
@@ -493,9 +506,9 @@
             <div class="work-thumb"><img src="img/health-pt.jpg" alt="바른 1:1 PT 샘플"></div>
             <div class="work-body">
               <div>
-                <div class="work-top"><span class="work-cat">헬스 · 1:1 PT 스튜디오</span><span class="work-style">다크 애슬레틱</span></div>
+                <div class="work-top"><span class="work-cat">헬스 · 1:1 PT 스튜디오</span><span class="work-style">횟수별 견적</span></div>
                 <h3 class="work-name">바른 1:1 PT</h3>
-                <p class="work-desc">고대비 다크 에디토리얼 + 주당 횟수별 PT 견적 시뮬레이터.</p>
+                <p class="work-desc">주간 운동 횟수를 고르면 수강료와 예상 기간을 확인해요.</p>
               </div>
               <div class="work-foot"><span>직접 열어보기</span><span>→</span></div>
             </div>
@@ -505,9 +518,9 @@
             <div class="work-thumb"><img src="img/health-yoga.jpg" alt="숨 요가 스튜디오 샘플"></div>
             <div class="work-body">
               <div>
-                <div class="work-top"><span class="work-cat">헬스 · 힐링 요가</span><span class="work-style">오가닉 스프레드</span></div>
+                <div class="work-top"><span class="work-cat">헬스 · 힐링 요가</span><span class="work-style">시간대별 수업</span></div>
                 <h3 class="work-name">숨 요가 스튜디오</h3>
-                <p class="work-desc">아치 프레임 에디토리얼 + 오전/점심/저녁 소그룹 시간표 필터.</p>
+                <p class="work-desc">오전·점심·저녁 중 내 시간에 맞는 수업을 찾아볼 수 있어요.</p>
               </div>
               <div class="work-foot"><span>직접 열어보기</span><span>→</span></div>
             </div>
@@ -518,9 +531,9 @@
             <div class="work-thumb"><img src="img/living-hero.jpg" alt="온정 홈케어 샘플"></div>
             <div class="work-body">
               <div>
-                <div class="work-top"><span class="work-cat">생활 · 입주청소</span><span class="work-style">스위스 스펙시트</span></div>
+                <div class="work-top"><span class="work-cat">생활 · 입주청소</span><span class="work-style">평형별 견적</span></div>
                 <h3 class="work-name">온정 홈케어</h3>
-                <p class="work-desc">첫 화면 즉시 평수별 견적 계산기 + 공간별 청소 범위 체크리스트.</p>
+                <p class="work-desc">평형별 예상 비용과 공간마다 포함된 청소 범위를 확인해요.</p>
               </div>
               <div class="work-foot"><span>직접 열어보기</span><span>→</span></div>
             </div>
@@ -530,9 +543,9 @@
             <div class="work-thumb"><img src="img/living-organize.jpg" alt="단정 공간정리 샘플"></div>
             <div class="work-body">
               <div>
-                <div class="work-top"><span class="work-cat">생활 · 정리수납 컨설팅</span><span class="work-style">에디토리얼 저널</span></div>
+                <div class="work-top"><span class="work-cat">생활 · 정리수납 컨설팅</span><span class="work-style">공간별 견적</span></div>
                 <h3 class="work-name">단정 공간정리</h3>
-                <p class="work-desc">공간별(드레스룸·주방·원룸) 정리 견적기와 3단계 수납 프로세스.</p>
+                <p class="work-desc">정리할 공간을 고르면 비용·인원·작업 범위를 확인해요.</p>
               </div>
               <div class="work-foot"><span>직접 열어보기</span><span>→</span></div>
             </div>
@@ -542,9 +555,9 @@
             <div class="work-thumb"><img src="img/living-pet.jpg" alt="포근 펫살롱 샘플"></div>
             <div class="work-body">
               <div>
-                <div class="work-top"><span class="work-cat">생활 · 반려견 미용</span><span class="work-style">소프트 부티크</span></div>
+                <div class="work-top"><span class="work-cat">생활 · 반려견 미용</span><span class="work-style">체중별 가격</span></div>
                 <h3 class="work-name">포근 펫살롱</h3>
-                <p class="work-desc">견종 체중별(3~10kg) 미용 정찰가 전환 + 1:1 오픈 미용실 원칙.</p>
+                <p class="work-desc">반려견 체중에 맞는 미용 가격과 소요 시간을 비교해요.</p>
               </div>
               <div class="work-foot"><span>직접 열어보기</span><span>→</span></div>
             </div>

@@ -17,7 +17,7 @@
       --paper: #F9F5F0;
       --moss: #2C3027;
       --moss-muted: #5B6053;
-      --terracotta: #9B5B3F;
+      --terracotta: #84492F;
       --terracotta-dark: #814930;
       --terracotta-soft: rgba(155, 91, 63, 0.12);
       --line: rgba(44, 48, 39, 0.14);
@@ -25,7 +25,7 @@
 
       --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --font-display-kr: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --font-serif-en: "Fraunces", Georgia, serif;
+      --font-serif-en: "Fraunces", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", Georgia, serif;
 
       --max-w: 1140px;
     }
@@ -301,7 +301,7 @@
 
     .section-head__eyebrow {
       font-family: var(--font-serif-en);
-      font-style: italic;
+      font-style: normal;
       font-size: 15px;
       color: var(--terracotta);
       margin: 0 0 8px;
@@ -542,7 +542,7 @@
       border-top-color: rgba(243, 236, 228, 0.2);
     }
 
-    /* FAQ & Visit */
+    /* 자주 묻는 질문 & Visit */
     .guide-grid {
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
@@ -662,7 +662,7 @@
 
     .site-footer__brand {
       font-family: var(--font-serif-en);
-      font-style: italic;
+      font-style: normal;
       font-size: 22px;
       color: var(--moss);
       margin-right: 10px;
@@ -727,6 +727,21 @@
         animation-duration: 0.01ms !important;
       }
     }
+
+    /* Mobile QA: readable copy and comfortable touch targets. */
+    body { word-break: keep-all; overflow-wrap: anywhere; }
+    a, button, summary, input, select { min-height: 44px; }
+    .filter-btn { min-height: 44px; }
+    a { align-content: center; }
+    a:not(.work-card) { display: inline-flex; align-items: center; }
+    button, summary { touch-action: manipulation; }
+    :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+    @media (max-width: 600px) {
+      pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+    }
+      .price-card__sub { font-size: 14px; } @media (max-width: 960px) { .hero__visual { order: 1; } }
+
+    body { font-variant-numeric: lining-nums; }
   </style>
 </head>
 <body>
@@ -740,7 +755,7 @@
       <nav class="masthead__nav" aria-label="주요 메뉴">
         <a href="#schedule">수업 시간표</a>
         <a href="#pricing">수강권 안내</a>
-        <a href="#guide">초보자 FAQ</a>
+        <a href="#guide">초보자 자주 묻는 질문</a>
         <a href="#visit">오시는 길</a>
       </nav>
 
@@ -756,7 +771,7 @@
     <section class="hero">
       <div class="container hero__spread">
         <div>
-          <p class="hero__eyebrow">Small Group &amp; 1:1 Healing Yoga</p>
+          <p class="hero__eyebrow">소그룹 · 1:1 요가</p>
           <h1 class="hero__title">하루의 긴장을 내려놓고,<br /><strong>깊게 숨 쉬는 시간.</strong></h1>
           <p class="hero__lead">
             어려운 동작을 해내는 것보다 오늘 내 호흡을 느끼는 것에 집중합니다.
@@ -787,7 +802,7 @@
           </div>
           <figcaption class="arch-caption">
             <span>SOOM YOGA STUDIO</span>
-            <span>BREATH · RESTORE · FLOW</span>
+            <span>호흡 · 휴식 · 움직임</span>
           </figcaption>
         </figure>
       </div>
@@ -798,7 +813,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-head__eyebrow">Weekly Timetable</p>
+            <p class="section-head__eyebrow">주간 수업 시간표</p>
             <h2 class="section-head__title">요일·시간대별 소그룹 수업 시간표</h2>
           </div>
           <p class="section-head__desc">
@@ -828,7 +843,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-head__eyebrow">Simple Pricing</p>
+            <p class="section-head__eyebrow">수강료 안내</p>
             <h2 class="section-head__title">1회 드롭인 &amp; 10회권 투명 가격</h2>
           </div>
           <p class="section-head__desc">
@@ -875,7 +890,7 @@
             </div>
             <ul class="price-card__list">
               <li>개별 호흡 패턴·통증 부위 맞춤 구성</li>
-              <li>임산부·회복기·완전 입문자 적합</li>
+              <li>입문자 상담 가능 · 임신 중이거나 회복 중이라면 참여 전 의료진과 상담해 주세요</li>
               <li>원하는 시간대 별도 조율 가능</li>
             </ul>
           </article>
@@ -883,12 +898,12 @@
       </div>
     </section>
 
-    <!-- Beginner FAQ & Visit -->
+    <!-- Beginner 자주 묻는 질문 & Visit -->
     <section id="guide" class="section">
       <div class="container guide-grid">
         <div>
-          <p class="section-head__eyebrow">Beginner Guide</p>
-          <h2 class="section-head__title" style="margin-bottom: 24px;">초보자 안내 FAQ</h2>
+          <p class="section-head__eyebrow">처음 시작하는 분께</p>
+          <h2 class="section-head__title" style="margin-bottom: 24px;">초보자 안내 자주 묻는 질문</h2>
 
           <div class="faq-list">
             <details class="faq-item" open>
@@ -938,7 +953,7 @@
         </div>
 
         <aside id="visit" class="visit-box">
-          <p class="section-head__eyebrow">Visit Soom</p>
+          <p class="section-head__eyebrow">숨 요가 오시는 길</p>
           <h2 class="visit-box__title">오시는 길 및 예약 안내</h2>
           <p class="visit-box__desc">
             조용한 골목 2층, 오후 햇살이 깊게 들어오는 공간입니다.
@@ -1010,7 +1025,7 @@
           name: "직장인 런치 릴랙스 (50분)",
           level: "입문",
           capacity: "정원 6인",
-          desc: "오래 앉아 굳은 목·어깨·허리를 가볍게 풀어내고 오후 집중력을 회복합니다.",
+          desc: "오래 앉아 굳은 목·어깨·허리를 가볍게 풀어내고 오후를 위한 가벼운 움직임을 연습합니다.",
           prep: "매트 무료 대여 / 땀이 적어 가벼운 복장 가능"
         },
         {
@@ -1040,7 +1055,7 @@
           name: "깊은 이완 인요가 & 명상",
           level: "입문",
           capacity: "정원 6인",
-          desc: "조명을 낮춘 공간에서 근막을 천천히 이완하고 숙면을 돕는 호흡으로 마무리합니다.",
+          desc: "조명을 낮춘 공간에서 편안한 자세를 유지하고 차분한 호흡으로 마무리합니다.",
           prep: "매트·담요 무료 대여 / 따뜻한 양말 권장"
         }
       ];

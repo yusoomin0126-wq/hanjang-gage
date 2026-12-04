@@ -21,7 +21,7 @@
       --rule: rgba(74, 31, 40, 0.2);
       --rule-strong: rgba(74, 31, 40, 0.65);
       --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-      --font-display: "Bodoni Moda", Georgia, serif;
+      --font-display: "Bodoni Moda", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", Georgia, serif;
       --max-w: 1240px;
     }
 
@@ -85,7 +85,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 1rem;
-      padding: 0.7rem 0;
+      padding-block: 0.7rem;
     }
 
     .issue-left {
@@ -99,7 +99,7 @@
       background-color: var(--blush);
       color: var(--rosewood);
       padding: 0.18rem 0.55rem;
-      font-size: 0.72rem;
+      font-size: 0.75rem;
       font-weight: 600;
       letter-spacing: 0.02em;
     }
@@ -148,7 +148,7 @@
     }
 
     .masthead-side {
-      font-size: 0.74rem;
+      font-size: 0.75rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--ink-muted);
@@ -382,7 +382,7 @@
 
     .sec-kicker {
       font-family: var(--font-display);
-      font-style: italic;
+      font-style: normal;
       font-size: 1.05rem;
       color: var(--ink-muted);
       margin: 0 0 0.35rem;
@@ -498,7 +498,7 @@
       color: var(--rosewood);
     }
 
-    /* 4-Step Studio Etiquette Hairline Grid */
+    /* 4-Step 방문 전 안내 Hairline Grid */
     .etiquette-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -710,6 +710,23 @@
         animation-duration: 0.01ms !important;
       }
     }
+
+    /* Mobile QA: readable copy and comfortable touch targets. */
+    body { word-break: keep-all; overflow-wrap: anywhere; }
+    @media (max-width: 640px) {
+      .lookbook-side { order: -1; }
+    }
+    a, button, summary, input, select { min-height: 44px; }
+    a { align-content: center; }
+    a:not(.work-card) { display: inline-flex; align-items: center; }
+    button, summary { touch-action: manipulation; }
+    :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+    @media (max-width: 600px) {
+      pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+    }
+      .price-row p, .seasonal-highlight-note, .price-footnote, .etiquette-cell p, .kakao-box p, .template-preview { font-size: 14px; }
+
+    body { font-variant-numeric: lining-nums; }
   </style>
 </head>
 <body>
@@ -717,7 +734,7 @@
     <div class="issue-bar">
       <div class="wrap issue-bar-inner">
         <div class="issue-left">
-          <span>YEONNAM-DONG · PRIVATE NAIL STUDIO</span>
+          <span>연남동 · 1인 예약제 네일샵</span>
           <span class="sample-pill">가상 업체 샘플</span>
         </div>
         <nav class="issue-links" aria-label="페이지 내 이동">
@@ -732,11 +749,11 @@
     <div class="wrap masthead">
       <div class="masthead-rule-top">
         <div class="masthead-side left">
-          Private 1:1 Care<br />By Appointment
+          1인 맞춤 관리<br />사전 예약제
         </div>
         <h1 class="masthead-word">soyo</h1>
         <div class="masthead-side right">
-          Gel Nail &amp; Care<br />Seoul, Yeonnam
+          젤네일 · 손발 관리<br />서울 연남동
         </div>
       </div>
       <div class="masthead-sub">
@@ -760,8 +777,8 @@
             />
           </div>
           <figcaption class="lookbook-caption">
-            <span>FIG. 01 — SHEER SYRUP &amp; CLEAN CUTICLE</span>
-            <span>SEASONAL LOOKBOOK</span>
+            <span>01 · 시럽 네일과 큐티클 정리</span>
+            <span>계절별 아트 사진</span>
           </figcaption>
         </figure>
 
@@ -776,9 +793,13 @@
             마음 편히 쉬어가는 1시간 30분을 제안합니다.
           </p>
 
+          <div class="lookbook-actions">
+            <a href="#pricing" class="btn-rosewood">전체 가격표 보기</a>
+            <a href="#visit" class="btn-ghost">카카오 예약 양식</a>
+          </div>
           <div class="seasonal-card">
             <div class="seasonal-card-head">
-              <h3 class="seasonal-card-title">Seasonal Quick Menu</h3>
+              <h3 class="seasonal-card-title">이달의 추천 메뉴</h3>
               <span class="seasonal-badge">젤 제거·케어 포함 투명 가격</span>
             </div>
             <p class="seasonal-highlight-note">
@@ -799,10 +820,6 @@
                 <span class="quick-price">25,000원</span>
               </li>
             </ul>
-            <div class="lookbook-actions">
-              <a href="#pricing" class="btn-rosewood">전체 가격표 보기</a>
-              <a href="#visit" class="btn-ghost">카카오 예약 양식</a>
-            </div>
           </div>
         </div>
       </div>
@@ -813,7 +830,7 @@
       <div class="wrap">
         <div class="sec-header">
           <div>
-            <p class="sec-kicker">Menu &amp; Rates</p>
+            <p class="sec-kicker">메뉴와 가격</p>
             <h2 class="sec-title" id="pricing-title">시술 카테고리 &amp; 아트 가격표</h2>
           </div>
           <p class="sec-sub">
@@ -909,7 +926,7 @@
           <div class="price-table">
             <article class="price-row">
               <div>
-                <h3>Design 01 · 로즈워터 시럽 그라데이션</h3>
+                <h3>아트 01 · 로즈워터 시럽 그라데이션</h3>
                 <p>손끝으로 갈수록 맑게 물드는 투명 장미빛 치크·그라데이션</p>
               </div>
               <div class="price-right">
@@ -920,7 +937,7 @@
 
             <article class="price-row">
               <div>
-                <h3>Design 02 · 슬림 마이크로 프렌치</h3>
+                <h3>아트 02 · 슬림 마이크로 프렌치</h3>
                 <p>누드 시럽 베이스 위 0.8mm 극세 라인으로 손가락이 길어 보이는 디자인</p>
               </div>
               <div class="price-right">
@@ -931,7 +948,7 @@
 
             <article class="price-row">
               <div>
-                <h3>Design 03 · 샴페인 마그넷 &amp; 미세 파츠</h3>
+                <h3>아트 03 · 샴페인 마그넷 &amp; 미세 파츠</h3>
                 <p>은은한 샴페인 골드 자석 젤 + 양손 2포인트 진주·스톤 장식</p>
               </div>
               <div class="price-right">
@@ -942,7 +959,7 @@
 
             <article class="price-row">
               <div>
-                <h3>Design 04 · 자개 쉘 잉크 마블</h3>
+                <h3>아트 04 · 자개 쉘 잉크 마블</h3>
                 <p>투명 밀키 베이스에 천연 자개 조각과 수채화 잉크 레이어링</p>
               </div>
               <div class="price-right">
@@ -953,7 +970,7 @@
 
             <article class="price-row">
               <div>
-                <h3>Design 05 · 매트 &amp; 글로시 믹스 텍스처</h3>
+                <h3>아트 05 · 매트 &amp; 글로시 믹스 텍스처</h3>
                 <p>벨벳 무광과 투명 입체 물방울 젤을 조합한 미니멀 아트</p>
               </div>
               <div class="price-right">
@@ -964,7 +981,7 @@
 
             <article class="price-row">
               <div>
-                <h3>Design 06 · 보르도 리본 &amp; 골드 라인</h3>
+                <h3>아트 06 · 보르도 리본 &amp; 골드 라인</h3>
                 <p>깊은 로즈우드 톤에 얇은 메탈 드로잉으로 포인트를 준 시그니처 아트</p>
               </div>
               <div class="price-right">
@@ -1052,12 +1069,12 @@
       </div>
     </section>
 
-    <!-- 4-Step Studio Etiquette / Reservation Rules -->
+    <!-- 4-Step 방문 전 안내 / Reservation Rules -->
     <section class="editorial-section" id="etiquette" aria-labelledby="etiquette-title">
       <div class="wrap">
         <div class="sec-header">
           <div>
-            <p class="sec-kicker">Studio Etiquette</p>
+            <p class="sec-kicker">방문 전 안내</p>
             <h2 class="sec-title" id="etiquette-title">편안한 방문을 위한 4가지 약속</h2>
           </div>
           <p class="sec-sub">
@@ -1097,7 +1114,7 @@
     <section class="editorial-section" id="visit" aria-labelledby="visit-title">
       <div class="wrap visit-grid">
         <div>
-          <p class="sec-kicker">Visit Us</p>
+          <p class="sec-kicker">오시는 길</p>
           <h2 class="sec-title" id="visit-title" style="margin-bottom: 1.5rem;">오시는 길 · 운영 안내</h2>
           <dl class="info-dl">
             <div>
