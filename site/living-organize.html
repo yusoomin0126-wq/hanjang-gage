@@ -17,7 +17,7 @@
       --bg-card: #FAF7F2;
       --ink-walnut: #36281E;
       --ink-taupe: #6F6253;
-      --ink-soft: #8D8070;
+      --ink-soft: #706354;
       --accent: #5C4636;
       --accent-dark: #3E2E22;
       --accent-tint: #E5DACB;
@@ -25,7 +25,7 @@
       --border-dark: #36281E;
       --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
       --font-display-ko: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-serif-en: "Cormorant Garamond", Georgia, serif;
+      --font-serif-en: "Cormorant Garamond", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", Georgia, serif;
       --container-max: 1120px;
     }
 
@@ -225,7 +225,7 @@
 
     .hero-caption-en {
       font-family: var(--font-serif-en);
-      font-style: italic;
+      font-style: normal;
       font-size: 15px;
     }
 
@@ -323,7 +323,7 @@
     .footnote-item span {
       display: block;
       font-family: var(--font-serif-en);
-      font-style: italic;
+      font-style: normal;
       font-size: 14px;
       color: var(--ink-soft);
     }
@@ -348,7 +348,7 @@
     .chapter-tag {
       display: block;
       font-family: var(--font-serif-en);
-      font-style: italic;
+      font-style: normal;
       font-size: 17px;
       color: var(--ink-taupe);
       margin-bottom: 8px;
@@ -555,7 +555,7 @@
     .process-num {
       display: block;
       font-family: var(--font-serif-en);
-      font-style: italic;
+      font-style: normal;
       font-size: 42px;
       line-height: 1;
       color: var(--ink-soft);
@@ -605,7 +605,7 @@
       white-space: nowrap;
     }
 
-    /* FAQ & Inquiry */
+    /* 자주 묻는 질문 & Inquiry */
     .faq-grid {
       display: grid;
       grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
@@ -821,6 +821,29 @@
         animation: none !important;
       }
     }
+
+    /* Mobile QA: readable copy and comfortable touch targets. */
+    body { word-break: keep-all; overflow-wrap: anywhere; }
+    @media (max-width: 640px) {
+      .hero-figure { order: 2; }
+      .hero-spread > div { display: flex; flex-direction: column; }
+      .hero-actions { order: 1; }
+      .hero-story { order: 2; }
+      .hero-footnotes { order: 3; }
+    }
+    a, button, summary, input, select { min-height: 44px; }
+    a { align-content: center; }
+    a:not(.work-card) { display: inline-flex; align-items: center; }
+    button, summary { touch-action: manipulation; }
+    :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+    @media (max-width: 600px) {
+      pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+    }
+
+
+    body { font-variant-numeric: lining-nums; }
+
+    @media (max-width: 760px) { .hero-actions { margin-bottom: 28px; } }
   </style>
 </head>
 <body>
@@ -841,7 +864,7 @@
         <a href="#story">이야기</a>
         <a href="#estimator">공간별 견적</a>
         <a href="#process">진행 과정</a>
-        <a href="#faq">FAQ · 문의</a>
+        <a href="#faq">자주 묻는 질문 · 문의</a>
       </nav>
       <a class="masthead-cta" href="#inquiry">사진 상담 안내</a>
     </div>
@@ -858,14 +881,14 @@
                 <img src="img/living-organize.jpg" alt="따뜻한 자연광 아래 단정하게 수납된 우드 선반과 생활 공간" />
               </div>
               <figcaption class="hero-caption">
-                <span>Chapter 01. 생활 동선에 맞춘 수납 배치</span>
-                <span class="hero-caption-en">Living Rhythm</span>
+                <span>01. 생활 동선에 맞춘 수납 배치</span>
+                <span class="hero-caption-en">생활 동선 맞춤</span>
               </figcaption>
             </div>
           </figure>
 
           <div>
-            <span class="editorial-kicker">Space Organizing Consulting</span>
+            <span class="editorial-kicker">정리수납 상담</span>
             <h1 class="hero-heading" id="hero-title">
               버리기 강요 없이<br />
               <strong>동선부터 다시<br />
@@ -889,15 +912,15 @@
 
             <div class="hero-footnotes">
               <div class="footnote-item">
-                <span>01. Diagnosis</span>
+                <span>01. 공간 진단</span>
                 <strong>사전 사진 진단 후 정찰 안내</strong>
               </div>
               <div class="footnote-item">
-                <span>02. Reuse First</span>
+                <span>02. 기존 물건 우선 활용</span>
                 <strong>기존 수납함 우선 활용</strong>
               </div>
               <div class="footnote-item">
-                <span>03. Keep Guide</span>
+                <span>03. 유지 방법 안내</span>
                 <strong>라벨링 및 유지 가이드 제공</strong>
               </div>
             </div>
@@ -910,7 +933,7 @@
     <section class="section" id="estimator" aria-labelledby="estimator-heading">
       <div class="container">
         <div class="section-header">
-          <span class="chapter-tag">Chapter 02 · Transparent Estimate</span>
+          <span class="chapter-tag">02 · 공간별 견적</span>
           <h2 class="section-title" id="estimator-heading">공간별 정리 컨설팅 견적기</h2>
           <p class="section-lead">
             가장 먼저 정돈하고 싶은 구역을 선택해 보세요. 예상 소요 시간과 투입 컨설턴트 수, 정찰 비용을 바로 확인하실 수 있습니다.
@@ -985,7 +1008,7 @@
     <section class="section process-section" id="process" aria-labelledby="process-heading">
       <div class="container">
         <div class="section-header">
-          <span class="chapter-tag">Chapter 03 · Method</span>
+          <span class="chapter-tag">03 · 정리 진행 과정</span>
           <h2 class="section-title" id="process-heading">비우기 → 분류 → 유지되는 수납 배치</h2>
           <p class="section-lead">
             보기 좋게 각만 잡는 일회성 정리가 아니라, 일주일 뒤에도 스스로 유지할 수 있는 3단계 구조로 진행합니다.
@@ -1027,12 +1050,12 @@
       </div>
     </section>
 
-    <!-- FAQ & Inquiry -->
+    <!-- 자주 묻는 질문 & Inquiry -->
     <section class="section" id="faq" aria-labelledby="faq-heading">
       <div class="container">
         <div class="faq-grid">
           <div>
-            <span class="chapter-tag">Chapter 04 · Questions &amp; Contact</span>
+            <span class="chapter-tag">04 · 자주 묻는 질문과 문의</span>
             <h2 class="section-title" id="faq-heading">상담 전 자주<br />여쭤보시는 이야기</h2>
             <p class="section-lead">
               집을 보여주는 일이 망설여지실 수 있다는 마음을 잘 압니다. 부담 없이 사진 3장부터 시작하실 수 있습니다.

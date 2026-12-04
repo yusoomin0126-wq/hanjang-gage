@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>결 프라이빗 필라테스 (gyeol) — 1:1 체형교정 기구 필라테스 | 가상 업체 샘플</title>
-  <meta name="description" content="몸이 뻣뻣해도 내 호흡부터 천천히. 1:1 체형교정 기구 필라테스 결(gyeol) 프라이빗 스튜디오 가상 업체 샘플 페이지입니다." />
+  <title>결 프라이빗 필라테스 (gyeol) — 1:1 자세와 움직임을 살피는 기구 필라테스 | 가상 업체 샘플</title>
+  <meta name="description" content="몸이 뻣뻣해도 내 호흡부터 천천히. 1:1 자세와 움직임을 살피는 기구 필라테스 결(gyeol) 프라이빗 스튜디오 가상 업체 샘플 페이지입니다." />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,14 +18,14 @@
       --sage-deep: #C5CFC0;
       --ink: #253028;
       --ink-muted: #58655B;
-      --ink-soft: #7B877D;
+      --ink-soft: #625D55;
       --line: rgba(37, 48, 40, 0.14);
       --line-strong: rgba(37, 48, 40, 0.28);
       --focus: #253028;
 
       --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --font-display-kr: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --font-serif-en: "Cormorant Garamond", Georgia, serif;
+      --font-serif-en: "Cormorant Garamond", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", Georgia, serif;
 
       --max-w: 1120px;
       --narrow-w: 780px;
@@ -152,7 +152,7 @@
     }
 
     .brand-mark__kr {
-      font-size: 11px;
+      font-size: 12px;
       letter-spacing: 0.22em;
       color: var(--ink-muted);
       font-weight: 500;
@@ -511,7 +511,7 @@
     }
 
     .plan-tag {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 600;
       padding: 2px 7px;
       background-color: var(--ink);
@@ -621,7 +621,7 @@
       color: var(--ink-muted);
     }
 
-    /* Clean FAQ */
+    /* Clean 자주 묻는 질문 */
     .faq-list {
       max-width: var(--narrow-w);
       margin: 0 auto;
@@ -857,6 +857,20 @@
         animation-duration: 0.01ms !important;
       }
     }
+
+    /* Mobile QA: readable copy and comfortable touch targets. */
+    body { word-break: keep-all; overflow-wrap: anywhere; }
+    a, button, summary, input, select { min-height: 44px; }
+    a { align-content: center; }
+    a:not(.work-card) { display: inline-flex; align-items: center; }
+    button, summary { touch-action: manipulation; }
+    :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+    @media (max-width: 600px) {
+      pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+    }
+
+
+    body { font-variant-numeric: lining-nums; }
   </style>
 </head>
 <body>
@@ -887,7 +901,7 @@
     <!-- Centered Architectural Monolith Hero -->
     <section class="hero">
       <div class="container">
-        <p class="hero__eyebrow">1:1 Private Apparatus Pilates</p>
+        <p class="hero__eyebrow">1:1 기구 필라테스</p>
         <h1 class="hero__title">몸이 뻣뻣해도,<br /><strong>내 호흡부터 천천히.</strong></h1>
         <p class="hero__lead">
           남의 속도에 맞추는 단체 수업 대신, 내 체형과 호흡의 결을 살피는 시간.<br />
@@ -910,8 +924,8 @@
         </div>
         <div class="container">
           <figcaption class="hero-visual__caption">
-            <span>GYEOL PRIVATE STUDIO — 100% 사전 예약제</span>
-            <span>REFORMER · CADILLAC · CHAIR · BARREL</span>
+            <span>GYEOL PRIVATE STUDIO — 사전 예약제</span>
+            <span>리포머 · 캐딜락 · 체어 · 바렐</span>
           </figcaption>
         </div>
       </figure>
@@ -921,7 +935,7 @@
     <section id="trial" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-head__num">01 / FIRST TRIAL FLOW</span>
+          <span class="section-head__num">01 / 첫 체험 진행 과정</span>
           <h2 class="section-head__title">처음 오시는 50분, 이렇게 진행됩니다</h2>
           <p class="section-head__desc">
             무리한 동작부터 시작하지 않습니다. 현재 몸 상태를 객관적으로 살핀 뒤
@@ -979,7 +993,7 @@
     <section id="pricing" class="section section--sage">
       <div class="container">
         <div class="section-head">
-          <span class="section-head__num">02 / TRANSPARENT TUITION</span>
+          <span class="section-head__num">02 / 수강료 안내</span>
           <h2 class="section-head__title">방문 전 확인하는 투명한 수강료</h2>
           <p class="section-head__desc">
             모든 수강료는 부가세 포함 정찰제로 운영됩니다. 1회 체험 후 충분히 고민하신 뒤
@@ -1017,7 +1031,7 @@
         <div id="pricing-panel" class="pricing-panel" role="tabpanel" aria-labelledby="tab-solo">
           <div class="pricing-panel__meta">
             <span class="pricing-panel__label" id="pricing-mode-title">1:1 프라이빗 레슨 (전담 강사 · 50분)</span>
-            <span class="pricing-panel__sub" id="pricing-mode-sub">체형 교정, 산전·산후 회복, 완전 입문자 추천</span>
+            <span class="pricing-panel__sub" id="pricing-mode-sub">자세와 움직임을 살피는 개인 수업 · 입문자 상담 가능</span>
           </div>
 
           <table class="price-table">
@@ -1067,7 +1081,7 @@
           </div>
 
           <div class="space-split__content">
-            <p class="space-split__eyebrow">03 / THE STUDIO</p>
+            <p class="space-split__eyebrow">03 / 운동 공간</p>
             <h2 class="space-split__title">시선에서 자유로운,<br />독립된 나만의 수련 공간</h2>
             <p class="space-split__text">
               큰 거울 앞에서 여러 사람과 동작을 비교할 필요가 없습니다.
@@ -1097,11 +1111,11 @@
       </div>
     </section>
 
-    <!-- Clean FAQ -->
+    <!-- Clean 자주 묻는 질문 -->
     <section id="faq" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-head__num">04 / FAQ</span>
+          <span class="section-head__num">04 / 자주 묻는 질문</span>
           <h2 class="section-head__title">처음 문의하시는 분들이 자주 묻는 질문</h2>
         </div>
 
@@ -1178,7 +1192,7 @@
             </div>
             <div class="visit-dl__row">
               <dt>예약 방식</dt>
-              <dd>100% 사전 예약제 (1:1 프라이빗 / 2:1 듀엣)</dd>
+              <dd>사전 예약제 (1:1 프라이빗 / 2:1 듀엣)</dd>
             </div>
             <div class="visit-dl__row">
               <dt>주차 안내</dt>
@@ -1205,7 +1219,7 @@
       const PLANS = {
         solo: {
           title: "1:1 프라이빗 레슨 (전담 강사 · 50분)",
-          sub: "체형 교정, 목·어깨 긴장 완화, 필라테스 입문자 추천",
+          sub: "자세와 움직임을 살피는 개인 수업 · 입문자 상담 가능",
           rows: [
             {
               name: "1회 체험 레슨",
@@ -1227,7 +1241,7 @@
             },
             {
               name: "20회권",
-              tag: "가장 많이 선택",
+              tag: "꾸준한 수련 추천",
               unit: "76,000원",
               total: "1,520,000원",
               period: "5개월",
@@ -1269,7 +1283,7 @@
             },
             {
               name: "20회권",
-              tag: "가장 많이 선택",
+              tag: "꾸준한 수련 추천",
               unit: "48,000원",
               total: "960,000원",
               period: "5개월",

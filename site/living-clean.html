@@ -17,7 +17,7 @@
       --bg-surface-alt: #E8EDF1;
       --ink-primary: #182026;
       --ink-secondary: #4A5763;
-      --ink-muted: #6E7C87;
+      --ink-muted: #596873;
       --accent: #25506B;
       --accent-dark: #19394D;
       --accent-soft: #EBF2F6;
@@ -29,7 +29,7 @@
       --status-opt-bg: #FBF1E4;
       --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --font-display: "Space Grotesk", "Pretendard Variable", sans-serif;
-      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --font-mono: "IBM Plex Mono", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", ui-monospace, SFMono-Regular, Menlo, monospace;
       --container-max: 1240px;
       --radius-sharp: 2px;
     }
@@ -325,7 +325,7 @@
     .spec-label {
       display: block;
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 12px;
       color: var(--ink-muted);
       margin-bottom: 6px;
       letter-spacing: 0.04em;
@@ -370,7 +370,7 @@
 
     .calc-head-code {
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 12px;
       color: #B8C7D3;
       letter-spacing: 0.05em;
     }
@@ -424,7 +424,7 @@
 
     .size-btn-sub {
       display: block;
-      font-size: 11px;
+      font-size: 12px;
       margin-top: 2px;
       opacity: 0.8;
     }
@@ -482,7 +482,7 @@
     .metric-k {
       display: block;
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 12px;
       color: var(--ink-muted);
       margin-bottom: 3px;
     }
@@ -682,7 +682,7 @@
 
     .tag-included {
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--status-ok);
       background-color: var(--status-ok-bg);
@@ -822,7 +822,7 @@
 
     .tag-optional {
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--status-opt);
       background-color: var(--status-opt-bg);
@@ -875,7 +875,7 @@
       color: var(--accent-dark);
     }
 
-    /* FAQ & Contact */
+    /* 자주 묻는 질문 & Contact */
     .faq-contact-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
@@ -958,7 +958,7 @@
     .selected-summary-label {
       display: block;
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 12px;
       color: var(--accent);
       margin-bottom: 4px;
     }
@@ -1170,6 +1170,22 @@
         animation: none !important;
       }
     }
+
+    /* Mobile QA: readable copy and comfortable touch targets. */
+    body { word-break: keep-all; overflow-wrap: anywhere; }
+    a, button, summary, input, select { min-height: 44px; }
+    a { align-content: center; }
+    a:not(.work-card) { display: inline-flex; align-items: center; }
+    button, summary { touch-action: manipulation; }
+    :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+    @media (max-width: 600px) {
+      pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+    }
+      .calc-note { font-size: 14px; } .hero-calc-link { margin-bottom: 20px; padding: 12px 20px; background: var(--accent); color: white; font-size: 14px; }
+
+    body { font-variant-numeric: lining-nums; }
+
+    .hero-lead + .hero-calc-link { margin-top: 24px; }
   </style>
 </head>
 <body>
@@ -1193,7 +1209,7 @@
         <a href="#calculator">즉시 견적</a>
         <a href="#checklist">공간별 범위</a>
         <a href="#pricing-policy">추가금 기준</a>
-        <a href="#faq">FAQ · 문의</a>
+        <a href="#faq">자주 묻는 질문 · 문의</a>
       </nav>
       <a class="header-cta" href="#contact">일정 상담</a>
     </div>
@@ -1206,7 +1222,7 @@
         <div class="hero-grid">
           <div class="hero-left">
             <div>
-              <span class="spec-kicker">DIRECT TEAM · STANDARD SPEC 01</span>
+              <span class="spec-kicker">직영팀 · 기본 작업 안내</span>
               <h1 class="hero-title" id="hero-heading">
                 현장 추가금 기준까지<br />
                 <em>먼저 공개하는</em><br />
@@ -1214,8 +1230,9 @@
               </h1>
               <p class="hero-lead">
                 하청 배정 없이 본사 교육을 마친 직영 팀이 직접 투입됩니다.
-                전화 문의를 기다리지 않아도 오른쪽 계산기에서 평수별 기준가와 투입 인원, 소요 시간을 2초 안에 확인하실 수 있습니다.
+                계산기에서 평수별 기준가와 투입 인원, 소요 시간을 확인하실 수 있습니다.
               </p>
+              <a class="hero-calc-link" href="#size-calculator">평수별 견적 바로 확인하기 ↓</a>
               <div class="guarantee-box">
                 <strong>현장 추가금 기준 사전 공개 원칙</strong>
                 기본 범위를 벗어나는 특수 오염·옵션 항목은 작업 전 현장 사진과 단가표를 함께 안내하며, 고객 동의 없이는 어떤 추가 작업도 진행하지 않습니다.
@@ -1224,30 +1241,30 @@
 
             <div class="hero-specs" aria-label="핵심 운영 기준">
               <div class="hero-spec-cell">
-                <span class="spec-label">01 / TEAM</span>
-                <span class="spec-value">100% 본사 직영 팀</span>
+                <span class="spec-label">01 / 작업팀</span>
+                <span class="spec-value">본사 직영 팀</span>
               </div>
               <div class="hero-spec-cell">
-                <span class="spec-label">02 / BILLING</span>
+                <span class="spec-label">02 / 비용</span>
                 <span class="spec-value">검수 완료 후 후불 정산</span>
               </div>
               <div class="hero-spec-cell">
-                <span class="spec-label">03 / FOLLOW-UP</span>
+                <span class="spec-label">03 / 사후 확인</span>
                 <span class="spec-value">입주 전 미흡 구역 재방문</span>
               </div>
             </div>
           </div>
 
           <div class="hero-right">
-            <div class="calc-sheet" role="region" aria-label="평수별 즉시 견적 계산기">
+            <div class="calc-sheet" id="size-calculator" role="region" aria-label="평수별 즉시 견적 계산기">
               <div class="calc-head">
                 <h2 class="calc-head-title">평수별 즉시 견적 계산기</h2>
-                <span class="calc-head-code">UNIT: KRW / VAT 별도</span>
+                <span class="calc-head-code">원 단위 / 부가세 별도</span>
               </div>
               <div class="calc-body">
                 <div class="calc-step-label">
                   <span>공급 평형을 선택하세요</span>
-                  <span class="mono" id="calc-code">SPEC: OJ-24</span>
+                  <span class="mono" id="calc-code">24평 기준</span>
                 </div>
 
                 <div class="size-tabs" role="group" aria-label="평수 선택">
@@ -1279,11 +1296,11 @@
 
                   <div class="calc-metrics">
                     <div class="metric-box">
-                      <span class="metric-k">CREW / 투입 인원</span>
+                      <span class="metric-k">투입 인원</span>
                       <span class="metric-v" id="calc-crew">직영 팀원 3명</span>
                     </div>
                     <div class="metric-box">
-                      <span class="metric-k">DURATION / 예상 소요</span>
+                      <span class="metric-k">예상 소요</span>
                       <span class="metric-v" id="calc-time">약 4.5 ~ 5시간</span>
                     </div>
                   </div>
@@ -1313,7 +1330,7 @@
           </div>
           <figcaption class="arch-caption">
             <span>입주 전 빈 공간의 건축 분진·보양지 잔여물·창틀 미세먼지를 표준 공정표대로 제거한 마감 기준입니다.</span>
-            <span class="arch-caption-code">FIG 01 · FINISH STANDARD</span>
+            <span class="arch-caption-code">청소 마무리 기준</span>
           </figcaption>
         </figure>
       </div>
@@ -1324,7 +1341,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-num">SECTION 02 · SCOPE MATRIX</span>
+            <span class="section-num">02 · 공간별 청소 범위</span>
             <h2 class="section-title" id="checklist-heading">공간별 청소 범위 체크리스트</h2>
           </div>
           <p class="section-desc">
@@ -1344,7 +1361,7 @@
             <div class="checklist-panel" role="tabpanel" id="checklist-panel" aria-live="polite">
               <div class="checklist-panel-head">
                 <h3 class="checklist-panel-title" id="room-panel-title">주방 표준 공정 (기본 포함)</h3>
-                <span class="tag-included">STANDARD INCLUDED</span>
+                <span class="tag-included">기본 포함</span>
               </div>
               <ul class="checklist-rows" id="room-checklist"></ul>
             </div>
@@ -1372,7 +1389,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-num">SECTION 03 · TRANSPARENT TERMS</span>
+            <span class="section-num">03 · 추가 비용 안내</span>
             <h2 class="section-title" id="policy-heading">기본 포함 vs 사전 합의 추가 항목</h2>
           </div>
           <p class="section-desc">
@@ -1448,17 +1465,17 @@
           <div>
             <strong>현장 사전 합의 원칙:</strong> 추가 항목이 발견되면 작업 시작 전 담당 팀장이 사진과 단가를 안내해 드립니다. 원하지 않으시면 기본 공정만 정찰가로 진행합니다.
           </div>
-          <span class="mono" style="color: var(--accent); font-weight: 600; white-space: nowrap;">NO SURPRISE FEE</span>
+          <span class="mono" style="color: var(--accent); font-weight: 600; white-space: nowrap;">추가 비용은 사전 안내</span>
         </div>
       </div>
     </section>
 
-    <!-- FAQ & Contact -->
+    <!-- 자주 묻는 질문 & Contact -->
     <section class="section" id="faq" aria-labelledby="faq-heading">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-num">SECTION 04 · FAQ &amp; INQUIRY</span>
+            <span class="section-num">04 · 자주 묻는 질문과 문의</span>
             <h2 class="section-title" id="faq-heading">자주 묻는 질문 및 일정 문의</h2>
           </div>
           <p class="section-desc">
@@ -1526,7 +1543,7 @@
             </p>
 
             <div class="selected-summary">
-              <span class="selected-summary-label">SELECTED SPEC</span>
+              <span class="selected-summary-label">선택한 청소 조건</span>
               <strong id="contact-selected">24평 (표준 아파트) · 기준가 320,000원 · 직영 3명</strong>
             </div>
 
@@ -1574,7 +1591,7 @@
     (function () {
       const sizeData = {
         studio: {
-          code: "SPEC: OJ-08",
+          code: "원룸 기준",
           label: "원룸 (전용 6~9평) 기준 정찰가",
           price: "180,000",
           crew: "직영 팀원 2명",
@@ -1584,7 +1601,7 @@
           cta: "원룸 기준으로 일정 문의하기 →"
         },
         p18: {
-          code: "SPEC: OJ-18",
+          code: "18평 기준",
           label: "18평형 (투룸·소형) 기준 정찰가",
           price: "250,000",
           crew: "직영 팀원 3명",
@@ -1594,7 +1611,7 @@
           cta: "18평 기준으로 일정 문의하기 →"
         },
         p24: {
-          code: "SPEC: OJ-24",
+          code: "24평 기준",
           label: "24평형 (표준 아파트) 기준 정찰가",
           price: "320,000",
           crew: "직영 팀원 3명",
@@ -1604,7 +1621,7 @@
           cta: "24평 기준으로 일정 문의하기 →"
         },
         p32: {
-          code: "SPEC: OJ-32",
+          code: "32평 기준",
           label: "32평형 (중형 아파트) 기준 정찰가",
           price: "410,000",
           crew: "직영 팀원 4명",
