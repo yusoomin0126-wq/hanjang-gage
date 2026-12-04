@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>바른 1:1 PT (BAREUN) — 초보자·직장인 프라이빗 PT | 가상 업체 샘플</title>
+  <meta name="description" content="운동 초보자와 직장인을 위한 체력·다이어트 1:1 프라이빗 PT 스튜디오 바른(BAREUN) 가상 업체 샘플 페이지입니다." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <style>
+    :root {
+      --bg: #111214;
+      --surface: #1A1C20;
+      --surface-elevated: #22252B;
+      --ink: #F2F1ED;
+      --ink-muted: #A1A6B0;
+      --ink-dim: #767C87;
+      --signal: #E05A2B;
+      --signal-hover: #F0693A;
+      --signal-soft: rgba(224, 90, 43, 0.14);
+      --line: rgba(242, 241, 237, 0.12);
+      --line-strong: rgba(242, 241, 237, 0.26);
+
+      --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-display: "Space Grotesk", "Pretendard Variable", sans-serif;
+
+      --max-w: 1200px;
+      --radius: 4px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      word-break: keep-all;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: 0;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--signal);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    /* Header */
+    .topbar {
+      border-bottom: 1px solid var(--line);
+      background-color: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .topbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 70px;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .logo__en {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .logo__kr {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--signal);
+      letter-spacing: 0.04em;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .nav a {
+      transition: color 0.18s ease;
+    }
+
+    .nav a:hover {
+      color: var(--ink);
+    }
+
+    .topbar__right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sample-tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      color: var(--ink-muted);
+      background-color: var(--surface);
+    }
+
+    .back-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      transition: border-color 0.18s ease, color 0.18s ease;
+    }
+
+    .back-link:hover {
+      border-color: var(--signal);
+      color: var(--signal);
+    }
+
+    /* Asymmetric Athletic Hero */
+    .hero {
+      padding-block: clamp(48px, 7vw, 96px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero__grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: clamp(32px, 5vw, 64px);
+      align-items: center;
+    }
+
+    .hero__kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--signal);
+      margin-bottom: 20px;
+    }
+
+    .hero__kicker::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background-color: var(--signal);
+    }
+
+    .hero__title {
+      font-size: clamp(38px, 5.8vw, 72px);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.03em;
+      margin: 0 0 24px;
+    }
+
+    .hero__title em {
+      font-style: normal;
+      color: var(--signal);
+    }
+
+    .hero__desc {
+      max-width: 520px;
+      font-size: 17px;
+      color: var(--ink-muted);
+      margin: 0 0 36px;
+      line-height: 1.75;
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 44px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 0 28px;
+      border-radius: var(--radius);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+
+    .btn--signal {
+      background-color: var(--signal);
+      color: #FFFFFF;
+      border: 1px solid var(--signal);
+    }
+
+    .btn--signal:hover {
+      background-color: var(--signal-hover);
+      border-color: var(--signal-hover);
+    }
+
+    .btn--outline {
+      background-color: transparent;
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+    }
+
+    .btn--outline:hover {
+      border-color: var(--ink);
+      background-color: var(--surface);
+    }
+
+    .hero-specs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    .hero-spec__label {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--ink-dim);
+      margin-bottom: 4px;
+    }
+
+    .hero-spec__val {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .hero__media {
+      margin: 0;
+    }
+
+    .hero__photo-box {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--line-strong);
+      background-color: var(--surface);
+      aspect-ratio: 4 / 5;
+    }
+
+    .hero__photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero__caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: var(--ink-dim);
+    }
+
+    /* Sections */
+    .section {
+      padding-block: clamp(64px, 8vw, 112px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: clamp(32px, 4vw, 48px);
+    }
+
+    .section-head__kicker {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--signal);
+      margin: 0 0 10px;
+    }
+
+    .section-head__title {
+      font-size: clamp(26px, 3.6vw, 40px);
+      font-weight: 800;
+      line-height: 1.22;
+      letter-spacing: -0.025em;
+      margin: 0;
+    }
+
+    .section-head__desc {
+      max-width: 440px;
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    /* Interactive PT Quote Simulator */
+    .freq-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .freq-btn {
+      text-align: left;
+      padding: 20px 22px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background-color: var(--surface);
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .freq-btn:hover {
+      border-color: var(--ink-muted);
+    }
+
+    .freq-btn[aria-pressed="true"] {
+      border-color: var(--signal);
+      background-color: var(--signal-soft);
+    }
+
+    .freq-btn__top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .freq-btn__title {
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .freq-btn__tag {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: var(--radius);
+      background-color: var(--surface-elevated);
+      color: var(--ink-muted);
+    }
+
+    .freq-btn[aria-pressed="true"] .freq-btn__tag {
+      background-color: var(--signal);
+      color: #FFFFFF;
+    }
+
+    .freq-btn__sub {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .quote-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .quote-card {
+      display: flex;
+      flex-direction: column;
+      padding: 28px 24px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background-color: var(--surface);
+    }
+
+    .quote-card.is-recommended {
+      border-color: var(--signal);
+      background-color: var(--surface-elevated);
+    }
+
+    .quote-card__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .quote-card__sessions {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .quote-card__badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: var(--radius);
+      background-color: var(--signal);
+      color: #FFFFFF;
+    }
+
+    .quote-card__unit {
+      font-size: 14px;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .quote-card__unit strong {
+      font-family: var(--font-display);
+      font-size: 26px;
+      color: var(--ink);
+      margin-right: 4px;
+    }
+
+    .quote-card__total {
+      font-size: 14px;
+      color: var(--ink-dim);
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .quote-card__duration {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      border-radius: var(--radius);
+      background-color: var(--bg);
+      border: 1px solid var(--line);
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .quote-card__duration strong {
+      color: var(--signal);
+      font-size: 15px;
+    }
+
+    .quote-card__list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .quote-card__list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .quote-card__list li::before {
+      content: "—";
+      color: var(--signal);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .sim-summary {
+      margin-top: 20px;
+      padding: 18px 22px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background-color: var(--surface);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .sim-summary strong {
+      color: var(--ink);
+    }
+
+    /* 3 Stark Numbered Concern Cards */
+    .concern-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .concern-card {
+      padding: 32px 26px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background-color: var(--surface);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .concern-card__num {
+      font-family: var(--font-display);
+      font-size: 40px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--signal);
+      margin-bottom: 18px;
+    }
+
+    .concern-card__q {
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+
+    .concern-card__a {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.75;
+    }
+
+    .concern-card__foot {
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-family: var(--font-display);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: var(--ink-dim);
+    }
+
+    /* FAQ + Visit 2-col */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(32px, 5vw, 60px);
+      align-items: start;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 0;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item__plus {
+      font-family: var(--font-display);
+      font-size: 22px;
+      color: var(--signal);
+      flex-shrink: 0;
+      transition: transform 0.18s ease;
+    }
+
+    .faq-item[open] .faq-item__plus {
+      transform: rotate(45deg);
+    }
+
+    .faq-item p {
+      margin: 0 0 20px;
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.75;
+    }
+
+    .visit-card {
+      padding: 30px 26px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line-strong);
+      background-color: var(--surface);
+    }
+
+    .visit-card__title {
+      font-size: 22px;
+      font-weight: 800;
+      margin: 0 0 8px;
+    }
+
+    .visit-card__sub {
+      font-size: 14px;
+      color: var(--ink-muted);
+      margin: 0 0 24px;
+    }
+
+    .visit-dl {
+      margin: 0 0 26px;
+      display: grid;
+      gap: 14px;
+      font-size: 14px;
+    }
+
+    .visit-dl__row {
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .visit-dl__row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .visit-dl dt {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .visit-dl dd {
+      margin: 0;
+      color: var(--ink-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 36px 0 52px;
+      font-size: 13px;
+      color: var(--ink-dim);
+    }
+
+    .site-footer__inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .site-footer__brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--ink);
+      margin-right: 12px;
+    }
+
+    .site-footer a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    @media (max-width: 960px) {
+      .nav {
+        display: none;
+      }
+
+      .hero__grid,
+      .freq-bar,
+      .quote-grid,
+      .concern-grid,
+      .bottom-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero__photo-box {
+        aspect-ratio: 16 / 10;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding-inline: 18px;
+      }
+
+      .topbar__inner {
+        min-height: 60px;
+      }
+
+      .sample-tag {
+        display: none;
+      }
+
+      .hero-specs {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .visit-dl__row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#" class="logo" aria-label="바른 1:1 PT 홈">
+        <span class="logo__en">BAREUN</span>
+        <span class="logo__kr">바른 1:1 PT</span>
+      </a>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#simulator">PT 견적 시뮬레이터</a>
+        <a href="#concerns">초보자 3가지 걱정</a>
+        <a href="#faq">FAQ & 오시는 길</a>
+      </nav>
+
+      <div class="topbar__right">
+        <span class="sample-tag">가상 업체 샘플</span>
+        <a href="index.html" class="back-link">← 샘플 목록</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Asymmetric Athletic Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <p class="hero__kicker">Private 1:1 Strength & Conditioning</p>
+          <h1 class="hero__title">헬스장 등록만 하고<br /><em>끝나지 않도록.</em></h1>
+          <p class="hero__desc">
+            운동 기구 사용법부터 직장인 현실 식단까지.
+            바른 1:1 PT는 초보자가 혼자서도 운동을 이어갈 수 있는
+            체력과 기본기를 만드는 프라이빗 트레이닝 스튜디오입니다.
+          </p>
+          <div class="hero__actions">
+            <a href="#simulator" class="btn btn--signal">주간 횟수별 PT 견적 계산</a>
+            <a href="#concerns" class="btn btn--outline">초보자 안내 먼저 보기</a>
+          </div>
+
+          <div class="hero-specs">
+            <div>
+              <span class="hero-spec__label">SESSION</span>
+              <span class="hero-spec__val">100% 1:1 · 회당 50분</span>
+            </div>
+            <div>
+              <span class="hero-spec__label">FACILITY</span>
+              <span class="hero-spec__val">개별 샤워실 · 운동복 무료</span>
+            </div>
+            <div>
+              <span class="hero-spec__label">POLICY</span>
+              <span class="hero-spec__val">정찰제 · 당일 강매 없음</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero__media">
+          <div class="hero__photo-box">
+            <img
+              src="img/health-pt.jpg"
+              alt="어두운 톤의 정돈된 바른 1:1 PT 프라이빗 트레이닝 공간"
+              width="960"
+              height="1200"
+            />
+          </div>
+          <figcaption class="hero__caption">
+            <span>BAREUN PRIVATE TRAINING</span>
+            <span>07:00 – 22:00</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Interactive Weekly Frequency PT Quote Simulator -->
+    <section id="simulator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-head__kicker">01 / INTERACTIVE ESTIMATE</p>
+            <h2 class="section-head__title">주간 운동 횟수별 PT 견적 시뮬레이터</h2>
+          </div>
+          <p class="section-head__desc">
+            일주일에 몇 번 오실 수 있는지 선택해 보세요.
+            10회·20회·30회 단가, 총액, 예상 기간과 포함 서비스가 즉시 계산됩니다.
+          </p>
+        </div>
+
+        <div class="freq-bar" role="group" aria-label="주간 운동 횟수 선택">
+          <button type="button" class="freq-btn" data-freq="1" aria-pressed="false">
+            <div class="freq-btn__top">
+              <span class="freq-btn__title">주 1회</span>
+              <span class="freq-btn__tag">HABIT</span>
+            </div>
+            <div class="freq-btn__sub">운동 습관 형성 · 야근이 잦은 직장인</div>
+          </button>
+
+          <button type="button" class="freq-btn" data-freq="2" aria-pressed="true">
+            <div class="freq-btn__top">
+              <span class="freq-btn__title">주 2회</span>
+              <span class="freq-btn__tag">STANDARD</span>
+            </div>
+            <div class="freq-btn__sub">체력 증진 · 체지방 감량 표준 빈도</div>
+          </button>
+
+          <button type="button" class="freq-btn" data-freq="3" aria-pressed="false">
+            <div class="freq-btn__top">
+              <span class="freq-btn__title">주 3회</span>
+              <span class="freq-btn__tag">INTENSIVE</span>
+            </div>
+            <div class="freq-btn__sub">단기 체형 변화 · 집중 코칭 플랜</div>
+          </button>
+        </div>
+
+        <div id="quote-grid" class="quote-grid" aria-live="polite">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="sim-summary" id="sim-summary">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Stark Numbered Dark Cards -->
+    <section id="concerns" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-head__kicker">02 / FOR BEGINNERS</p>
+            <h2 class="section-head__title">PT 처음 오시는 분이 가장 걱정하는 3가지</h2>
+          </div>
+          <p class="section-head__desc">
+            운동 경험이 전혀 없어도 시작할 수 있도록, 불필요한 긴장과 부담을 줄이는 원칙으로 운영합니다.
+          </p>
+        </div>
+
+        <div class="concern-grid">
+          <article class="concern-card">
+            <div>
+              <div class="concern-card__num">01</div>
+              <h3 class="concern-card__q">기구 이름도 모르는데 남들 시선이 부담스러울까 봐</h3>
+              <p class="concern-card__a">
+                동시간대 수업 인원을 제한하는 프라이빗 구조입니다. 무거운 중량을 들기 전에
+                호흡과 관절 가동성, 맨몸 기본 자세부터 차근차근 익힙니다.
+              </p>
+            </div>
+            <div class="concern-card__foot">PRIVATE FLOOR · STEP-BY-STEP</div>
+          </article>
+
+          <article class="concern-card">
+            <div>
+              <div class="concern-card__num">02</div>
+              <h3 class="concern-card__q">닭가슴살과 샐러드만 먹으라고 강요할까 봐</h3>
+              <p class="concern-card__a">
+                유지할 수 없는 극단적 식단은 처방하지 않습니다. 직장 구내식당, 편의점,
+                회식 일정까지 반영해 현실적으로 조절 가능한 식단 피드백을 드립니다.
+              </p>
+            </div>
+            <div class="concern-card__foot">REALISTIC NUTRITION FEEDBACK</div>
+          </article>
+
+          <article class="concern-card">
+            <div>
+              <div class="concern-card__num">03</div>
+              <h3 class="concern-card__q">상담만 받으러 갔다가 결제 압박을 받을까 봐</h3>
+              <p class="concern-card__a">
+                모든 회차별 단가와 총액을 홈페이지에 투명하게 공개합니다.
+                1회 체험·상담 후에는 견적서만 전달드리며 당일 등록을 권유하지 않습니다.
+              </p>
+            </div>
+            <div class="concern-card__foot">FIXED PRICE · NO PRESSURE</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & Visit -->
+    <section id="faq" class="section">
+      <div class="container bottom-grid">
+        <div>
+          <p class="section-head__kicker">03 / FAQ</p>
+          <h2 class="section-head__title" style="margin-bottom: 24px;">자주 묻는 질문</h2>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>운동복이나 수건, 샤워용품을 따로 챙겨야 하나요?</span>
+                <span class="faq-item__plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                실내 전용 운동화만 준비해 주시면 됩니다. 운동복, 수건, 개별 1인 샤워실과
+                기본 어메니티가 모두 구비되어 있어 퇴근길에도 가볍게 방문하실 수 있습니다.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>갑작스러운 야근이 생기면 수업 일정을 변경할 수 있나요?</span>
+                <span class="faq-item__plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                수업 시작 24시간 전까지 전담 트레이너에게 연락 주시면 횟수 차감 없이
+                다른 요일·시간으로 변경해 드립니다.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>PT가 없는 날에도 혼자 나와서 개인 운동을 할 수 있나요?</span>
+                <span class="faq-item__plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                네. 20회권·30회권 등록 시 PT 기간 동안 센터 개인 운동 자유 이용이 포함되며,
+                혼자 하실 수 있는 주간 개인 루틴 표도 함께 정리해 드립니다.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>1회 체험(OT)만 먼저 받아볼 수 있나요?</span>
+                <span class="faq-item__plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                가능합니다. 1회 체험은 체성분 측정 + 움직임 평가 + 35분 실제 트레이닝으로
+                진행되며 비용은 30,000원(부가세 포함)입니다.
+              </p>
+            </details>
+          </div>
+        </div>
+
+        <aside class="visit-card">
+          <p class="section-head__kicker" style="margin-bottom: 8px;">04 / VISIT</p>
+          <h2 class="visit-card__title">오시는 길 및 상담 안내</h2>
+          <p class="visit-card__sub">100% 사전 예약제로 운영됩니다. 방문 전 원하시는 시간대를 남겨주세요.</p>
+
+          <dl class="visit-dl">
+            <div class="visit-dl__row">
+              <dt>위치 (가상)</dt>
+              <dd>서울특별시 강남구 테헤란로 00길 00, 지하 1층 (가상 업체 샘플 주소)</dd>
+            </div>
+            <div class="visit-dl__row">
+              <dt>운영 시간</dt>
+              <dd>평일 07:00 – 22:00 · 주말 09:00 – 18:00</dd>
+            </div>
+            <div class="visit-dl__row">
+              <dt>주차 안내</dt>
+              <dd>건물 내 기계식 주차 2시간 무료 지원</dd>
+            </div>
+            <div class="visit-dl__row">
+              <dt>1회 체험</dt>
+              <dd>30,000원 (인바디 측정 · 움직임 평가 포함)</dd>
+            </div>
+          </dl>
+
+          <a href="#simulator" class="btn btn--signal" style="width: 100%;">견적 시뮬레이터 다시 보기</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <span class="site-footer__brand">BAREUN</span>
+        <span>바른 1:1 PT · 본 페이지는 시연용 <strong>가상 업체 샘플</strong>입니다.</span>
+      </div>
+      <a href="index.html">← 전체 샘플 목록으로 돌아가기</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const TIERS = [
+        {
+          sessions: 10,
+          unitPrice: 75000,
+          baseFeatures: [
+            "1:1 전담 트레이닝 50분",
+            "인바디 측정 및 기초 체력 리포트",
+            "운동복·수건·개별 샤워실 무료 이용"
+          ]
+        },
+        {
+          sessions: 20,
+          unitPrice: 68000,
+          baseFeatures: [
+            "1:1 전담 트레이닝 50분",
+            "식단 피드백 (평일 메신저 체크)",
+            "PT 기간 중 개인 운동 센터 자유 이용",
+            "주간 개인 운동 루틴 가이드 제공"
+          ]
+        },
+        {
+          sessions: 30,
+          unitPrice: 62000,
+          baseFeatures: [
+            "1:1 전담 트레이닝 50분",
+            "주 7일 밀착 식단 피드백",
+            "PT 기간 중 개인 운동 센터 자유 이용",
+            "종료 후 혼자 이어가는 자립 루틴 설계"
+          ]
+        }
+      ];
+
+      const FREQ_META = {
+        1: {
+          label: "주 1회",
+          recommended: 10,
+          rhythm: "주 1회 PT + 홈트·개인 운동 루틴 1회 병행 권장",
+          dietNote: "주 1회 식사 기록 점검 중심",
+          durationFn: (s) => `약 ${s}주 (약 ${(s / 4.3).toFixed(1)}개월)`
+        },
+        2: {
+          label: "주 2회",
+          recommended: 20,
+          rhythm: "상·하체 분할 또는 전신 체력 강화의 가장 안정적인 리듬",
+          dietNote: "평일 식단 피드백 + 유산소 가이드 포함",
+          durationFn: (s) => {
+            const w = Math.ceil(s / 2);
+            return `약 ${w}주 (약 ${(w / 4.3).toFixed(1)}개월)`;
+          }
+        },
+        3: {
+          label: "주 3회",
+          recommended: 30,
+          rhythm: "근력·체지방 집중 관리, 빠른 자세 습득에 적합한 빈도",
+          dietNote: "주간 식단 밀착 피드백 + 체성분 2주 주기 점검",
+          durationFn: (s) => {
+            const w = Math.ceil(s / 3);
+            return `약 ${w}주 (약 ${(w / 4.3).toFixed(1)}개월)`;
+          }
+        }
+      };
+
+      const buttons = document.querySelectorAll(".freq-btn");
+      const grid = document.getElementById("quote-grid");
+      const summary = document.getElementById("sim-summary");
+
+      function won(n) {
+        return n.toLocaleString("ko-KR") + "원";
+      }
+
+      function render(freq) {
+        const meta = FREQ_META[freq];
+        if (!meta) return;
+
+        grid.innerHTML = TIERS.map((tier) => {
+          const total = tier.sessions * tier.unitPrice;
+          const isRec = tier.sessions === meta.recommended;
+          const extra =
+            tier.sessions === 10
+              ? meta.dietNote
+              : `${meta.label} 리듬 맞춤 개인 루틴 업데이트`;
+
+          return `
+            <article class="quote-card ${isRec ? "is-recommended" : ""}">
+              <div class="quote-card__head">
+                <span class="quote-card__sessions">${tier.sessions}회권</span>
+                ${isRec ? `<span class="quote-card__badge">${meta.label} 추천</span>` : ""}
+              </div>
+              <div class="quote-card__unit">
+                회당 <strong>${won(tier.unitPrice)}</strong>
+              </div>
+              <div class="quote-card__total">총액 ${won(total)} (부가세 포함)</div>
+              <div class="quote-card__duration">
+                <span>예상 소요 기간</span>
+                <strong>${meta.durationFn(tier.sessions)}</strong>
+              </div>
+              <ul class="quote-card__list">
+                ${tier.baseFeatures.map((f) => `<li>${f}</li>`).join("")}
+                <li>${extra}</li>
+              </ul>
+            </article>
+          `;
+        }).join("");
+
+        summary.innerHTML = `
+          <div><strong>${meta.label} 기준 권장 리듬:</strong> ${meta.rhythm}</div>
+          <div>모든 회차 동일 정찰제 · 카드/계좌이체 동일 금액</div>
+        `;
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const freq = Number(btn.dataset.freq);
+          buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+          render(freq);
+        });
+      });
+
+      render(2);
+    })();
+  </script>
+</body>
+</html>
