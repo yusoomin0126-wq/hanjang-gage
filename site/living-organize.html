@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>단정 공간정리 | 1인 가구·신혼·육아가정 정리수납 컨설팅 (가상 업체 샘플)</title>
+  <meta name="description" content="버리기 강요 없이 동선부터 다시 설계하는 정리수납 컨설팅, 단정 공간정리 가상 업체 샘플 페이지입니다." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" />
+  <style>
+    :root {
+      --bg-paper: #F5F0E8;
+      --bg-surface: #ECE4D7;
+      --bg-card: #FAF7F2;
+      --ink-walnut: #36281E;
+      --ink-taupe: #6F6253;
+      --ink-soft: #8D8070;
+      --accent: #5C4636;
+      --accent-dark: #3E2E22;
+      --accent-tint: #E5DACB;
+      --border-paper: #D8CEC0;
+      --border-dark: #36281E;
+      --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display-ko: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif-en: "Cormorant Garamond", Georgia, serif;
+      --container-max: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-paper);
+      color: var(--ink-walnut);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.75;
+      word-break: keep-all;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid var(--ink-walnut);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 28px;
+    }
+
+    /* Editorial Top Notice */
+    .sample-strip {
+      border-bottom: 1px solid var(--border-paper);
+      background-color: var(--bg-surface);
+      font-size: 13px;
+      color: var(--ink-taupe);
+    }
+
+    .sample-strip-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 40px;
+      padding-block: 6px;
+    }
+
+    .sample-back {
+      font-weight: 600;
+      color: var(--ink-walnut);
+      border-bottom: 1px solid var(--ink-walnut);
+      padding-bottom: 1px;
+      transition: opacity 0.2s ease;
+    }
+
+    .sample-back:hover {
+      opacity: 0.7;
+    }
+
+    /* Editorial Masthead */
+    .masthead {
+      border-bottom: 1px solid var(--border-paper);
+      background-color: rgba(245, 240, 232, 0.94);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .masthead-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 70px;
+      gap: 20px;
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .brand-ko {
+      font-family: var(--font-display-ko);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.035em;
+    }
+
+    .brand-en {
+      font-family: var(--font-serif-en);
+      font-size: 15px;
+      font-style: italic;
+      color: var(--ink-taupe);
+      letter-spacing: 0.08em;
+    }
+
+    .masthead-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 14px;
+      color: var(--ink-taupe);
+    }
+
+    .masthead-nav a {
+      transition: color 0.2s ease;
+    }
+
+    .masthead-nav a:hover {
+      color: var(--ink-walnut);
+    }
+
+    .masthead-cta {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-walnut);
+      padding: 8px 16px;
+      border: 1px solid var(--ink-walnut);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .masthead-cta:hover {
+      background-color: var(--ink-walnut);
+      color: var(--bg-paper);
+    }
+
+    /* Editorial 2-Column Hero: Photo LEFT, Story RIGHT */
+    .hero {
+      padding-block: 64px 80px;
+      border-bottom: 1px solid var(--border-paper);
+    }
+
+    .hero-spread {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: 56px;
+      align-items: center;
+    }
+
+    .hero-figure {
+      margin: 0;
+    }
+
+    .hero-photo-frame {
+      padding: 14px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-paper);
+    }
+
+    .hero-photo-wrap {
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background-color: var(--bg-surface);
+    }
+
+    .hero-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--ink-taupe);
+    }
+
+    .hero-caption-en {
+      font-family: var(--font-serif-en);
+      font-style: italic;
+      font-size: 15px;
+    }
+
+    .editorial-kicker {
+      display: inline-block;
+      font-family: var(--font-serif-en);
+      font-size: 15px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-taupe);
+      margin-bottom: 18px;
+    }
+
+    .hero-heading {
+      margin: 0;
+      font-family: var(--font-display-ko);
+      font-size: clamp(32px, 4.1vw, 48px);
+      line-height: 1.24;
+      font-weight: 300;
+      letter-spacing: -0.04em;
+      color: var(--ink-walnut);
+    }
+
+    .hero-heading strong {
+      font-weight: 700;
+    }
+
+    .hero-rule {
+      width: 48px;
+      height: 1px;
+      background-color: var(--ink-walnut);
+      margin: 26px 0;
+    }
+
+    .hero-story {
+      margin: 0 0 18px;
+      font-size: 16px;
+      color: var(--ink-taupe);
+      line-height: 1.85;
+    }
+
+    .hero-story strong {
+      color: var(--ink-walnut);
+      font-weight: 600;
+    }
+
+    .hero-actions {
+      margin-top: 30px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 26px;
+      background-color: var(--ink-walnut);
+      color: var(--bg-paper);
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid var(--ink-walnut);
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn-text {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink-walnut);
+      border-bottom: 1px solid var(--border-dark);
+      padding-bottom: 3px;
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-text:hover {
+      opacity: 0.7;
+    }
+
+    .hero-footnotes {
+      margin-top: 38px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-paper);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .footnote-item span {
+      display: block;
+      font-family: var(--font-serif-en);
+      font-style: italic;
+      font-size: 14px;
+      color: var(--ink-soft);
+    }
+
+    .footnote-item strong {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-walnut);
+    }
+
+    /* Section Commons */
+    .section {
+      padding-block: 84px;
+      border-bottom: 1px solid var(--border-paper);
+    }
+
+    .section-header {
+      max-width: 640px;
+      margin-bottom: 42px;
+    }
+
+    .chapter-tag {
+      display: block;
+      font-family: var(--font-serif-en);
+      font-style: italic;
+      font-size: 17px;
+      color: var(--ink-taupe);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      margin: 0 0 12px;
+      font-family: var(--font-display-ko);
+      font-size: clamp(26px, 3.2vw, 36px);
+      line-height: 1.26;
+      font-weight: 700;
+      letter-spacing: -0.035em;
+    }
+
+    .section-lead {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-taupe);
+    }
+
+    /* Interactive Space Estimator */
+    .estimator-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-paper);
+      padding: 36px;
+    }
+
+    .space-selector {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .space-btn {
+      padding: 15px 12px;
+      background-color: var(--bg-paper);
+      border: 1px solid var(--border-paper);
+      text-align: center;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .space-btn:hover {
+      border-color: var(--ink-walnut);
+    }
+
+    .space-btn[aria-pressed="true"] {
+      background-color: var(--ink-walnut);
+      border-color: var(--ink-walnut);
+      color: var(--bg-paper);
+    }
+
+    .space-btn-title {
+      display: block;
+      font-family: var(--font-display-ko);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .space-btn-sub {
+      display: block;
+      font-size: 12px;
+      margin-top: 3px;
+      opacity: 0.78;
+    }
+
+    .estimator-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .est-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-paper);
+      margin-bottom: 20px;
+    }
+
+    .est-space-name {
+      margin: 0;
+      font-family: var(--font-display-ko);
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.035em;
+    }
+
+    .est-target {
+      font-size: 13px;
+      color: var(--ink-taupe);
+    }
+
+    .est-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .est-metric {
+      padding: 16px;
+      background-color: var(--bg-paper);
+      border: 1px solid var(--border-paper);
+    }
+
+    .est-metric-k {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-taupe);
+      margin-bottom: 4px;
+    }
+
+    .est-metric-v {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink-walnut);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .est-metric-v.price {
+      font-family: var(--font-display-ko);
+      font-size: 21px;
+      letter-spacing: -0.03em;
+    }
+
+    .est-method-note {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-taupe);
+      background-color: var(--bg-surface);
+      padding: 14px 16px;
+    }
+
+    .est-details {
+      padding-left: 28px;
+      border-left: 1px solid var(--border-paper);
+    }
+
+    .est-details h4 {
+      margin: 0 0 12px;
+      font-family: var(--font-display-ko);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .est-list {
+      list-style: none;
+      margin: 0 0 22px;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink-taupe);
+    }
+
+    .est-list li {
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .est-list li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--ink-soft);
+    }
+
+    .est-prep {
+      padding-top: 16px;
+      border-top: 1px dashed var(--border-paper);
+      font-size: 13px;
+      color: var(--ink-taupe);
+    }
+
+    .est-prep strong {
+      display: block;
+      color: var(--ink-walnut);
+      margin-bottom: 4px;
+    }
+
+    /* 3-Step Process */
+    .process-section {
+      background-color: var(--bg-surface);
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .process-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-paper);
+      padding: 32px 26px;
+    }
+
+    .process-num {
+      display: block;
+      font-family: var(--font-serif-en);
+      font-style: italic;
+      font-size: 42px;
+      line-height: 1;
+      color: var(--ink-soft);
+      margin-bottom: 18px;
+    }
+
+    .process-card h3 {
+      margin: 0 0 12px;
+      font-family: var(--font-display-ko);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+
+    .process-card p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-taupe);
+      line-height: 1.8;
+    }
+
+    .editorial-quote {
+      margin-top: 36px;
+      padding: 28px 32px;
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .editorial-quote blockquote {
+      margin: 0;
+      font-family: var(--font-display-ko);
+      font-size: clamp(18px, 2.2vw, 22px);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.5;
+      color: var(--ink-walnut);
+    }
+
+    .editorial-quote span {
+      font-size: 13px;
+      color: var(--ink-taupe);
+      white-space: nowrap;
+    }
+
+    /* FAQ & Inquiry */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .inquiry-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-paper);
+      padding: 28px;
+      margin-top: 24px;
+    }
+
+    .inquiry-card h3 {
+      margin: 0 0 10px;
+      font-family: var(--font-display-ko);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+
+    .inquiry-steps {
+      list-style: none;
+      margin: 16px 0 20px;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink-taupe);
+    }
+
+    .inquiry-steps strong {
+      color: var(--ink-walnut);
+      margin-right: 6px;
+    }
+
+    .inquiry-meta {
+      padding-top: 16px;
+      border-top: 1px solid var(--border-paper);
+      font-size: 14px;
+      color: var(--ink-taupe);
+      display: grid;
+      gap: 6px;
+    }
+
+    .inquiry-meta strong {
+      color: var(--ink-walnut);
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-paper);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      padding: 20px 2px;
+      font-family: var(--font-display-ko);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-icon {
+      font-family: var(--font-serif-en);
+      font-size: 22px;
+      color: var(--ink-taupe);
+      line-height: 1;
+    }
+
+    .faq-item[open] .faq-icon::before {
+      content: "−";
+    }
+
+    .faq-icon::before {
+      content: "+";
+    }
+
+    .faq-answer {
+      padding: 0 2px 22px;
+      font-size: 15px;
+      color: var(--ink-taupe);
+      line-height: 1.85;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding-block: 44px;
+      font-size: 13px;
+      color: var(--ink-taupe);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display-ko);
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--ink-walnut);
+      margin-bottom: 8px;
+    }
+
+    .footer-note {
+      margin: 0;
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    .footer-back {
+      padding: 10px 18px;
+      border: 1px solid var(--border-dark);
+      color: var(--ink-walnut);
+      font-weight: 600;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .footer-back:hover {
+      background-color: var(--ink-walnut);
+      color: var(--bg-paper);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-spread,
+      .estimator-body,
+      .process-grid,
+      .faq-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-spread {
+        gap: 36px;
+      }
+
+      .est-details {
+        padding-left: 0;
+        padding-top: 24px;
+        border-left: none;
+        border-top: 1px solid var(--border-paper);
+      }
+
+      .masthead-nav {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding-inline: 18px;
+      }
+
+      .sample-strip-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero {
+        padding-block: 36px 52px;
+      }
+
+      .section {
+        padding-block: 56px;
+      }
+
+      .hero-footnotes {
+        grid-template-columns: 1fr;
+      }
+
+      .estimator-box {
+        padding: 20px 16px;
+      }
+
+      .space-selector {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .est-metrics {
+        grid-template-columns: 1fr;
+      }
+
+      .est-title-row {
+        flex-direction: column;
+        gap: 4px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sample-strip">
+    <div class="container sample-strip-inner">
+      <span>가상 업체 샘플 · 생활(정리수납 컨설팅) 업종 예시 페이지</span>
+      <a class="sample-back" href="index.html">← 전체 샘플 목록으로</a>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="brand-mark" href="#top">
+        <span class="brand-ko">단정 공간정리</span>
+        <span class="brand-en">danjeong</span>
+      </a>
+      <nav class="masthead-nav" aria-label="주요 메뉴">
+        <a href="#story">이야기</a>
+        <a href="#estimator">공간별 견적</a>
+        <a href="#process">진행 과정</a>
+        <a href="#faq">FAQ · 문의</a>
+      </nav>
+      <a class="masthead-cta" href="#inquiry">사진 상담 안내</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Editorial 2-Column Hero -->
+    <section class="hero" id="story" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-spread">
+          <figure class="hero-figure">
+            <div class="hero-photo-frame">
+              <div class="hero-photo-wrap">
+                <img src="img/living-organize.jpg" alt="따뜻한 자연광 아래 단정하게 수납된 우드 선반과 생활 공간" />
+              </div>
+              <figcaption class="hero-caption">
+                <span>Chapter 01. 생활 동선에 맞춘 수납 배치</span>
+                <span class="hero-caption-en">Living Rhythm</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <div>
+            <span class="editorial-kicker">Space Organizing Consulting</span>
+            <h1 class="hero-heading" id="hero-title">
+              버리기 강요 없이<br />
+              <strong>동선부터 다시<br />
+              설계합니다</strong>
+            </h1>
+            <div class="hero-rule" aria-hidden="true"></div>
+            <p class="hero-story">
+              정리가 오래 유지되지 않는 이유는 물건이 많아서가 아니라,
+              <strong>꺼내고 제자리에 두는 동선이 생활 패턴과 맞지 않기 때문</strong>입니다.
+            </p>
+            <p class="hero-story">
+              단정 공간정리는 1인 가구·신혼·육아가정의 하루 일과를 먼저 듣습니다.
+              억지로 물건을 버리게 하거나 새 수납함을 사도록 권하지 않고,
+              지금 가진 공간과 수납 도구를 중심으로 다시 흐트러지지 않는 자리를 함께 만듭니다.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn-primary" href="#estimator">공간별 컨설팅 견적 보기 ↓</a>
+              <a class="btn-text" href="#process">3단계 진행 방식 읽기</a>
+            </div>
+
+            <div class="hero-footnotes">
+              <div class="footnote-item">
+                <span>01. Diagnosis</span>
+                <strong>사전 사진 진단 후 정찰 안내</strong>
+              </div>
+              <div class="footnote-item">
+                <span>02. Reuse First</span>
+                <strong>기존 수납함 우선 활용</strong>
+              </div>
+              <div class="footnote-item">
+                <span>03. Keep Guide</span>
+                <strong>라벨링 및 유지 가이드 제공</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Space Estimator -->
+    <section class="section" id="estimator" aria-labelledby="estimator-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="chapter-tag">Chapter 02 · Transparent Estimate</span>
+          <h2 class="section-title" id="estimator-heading">공간별 정리 컨설팅 견적기</h2>
+          <p class="section-lead">
+            가장 먼저 정돈하고 싶은 구역을 선택해 보세요. 예상 소요 시간과 투입 컨설턴트 수, 정찰 비용을 바로 확인하실 수 있습니다.
+          </p>
+        </div>
+
+        <div class="estimator-box">
+          <div class="space-selector" role="group" aria-label="정리 대상 공간 선택">
+            <button type="button" class="space-btn" data-space="dressroom" aria-pressed="true">
+              <span class="space-btn-title">드레스룸</span>
+              <span class="space-btn-sub">옷장·행거·계절 의류</span>
+            </button>
+            <button type="button" class="space-btn" data-space="kitchen" aria-pressed="false">
+              <span class="space-btn-title">주방·팬트리</span>
+              <span class="space-btn-sub">식기·조리도구·식재료</span>
+            </button>
+            <button type="button" class="space-btn" data-space="kids" aria-pressed="false">
+              <span class="space-btn-title">아이방</span>
+              <span class="space-btn-sub">장난감·교구·성장 동선</span>
+            </button>
+            <button type="button" class="space-btn" data-space="studio" aria-pressed="false">
+              <span class="space-btn-title">원룸 전체</span>
+              <span class="space-btn-sub">1인 가구 생활 구역 통합</span>
+            </button>
+          </div>
+
+          <div class="estimator-body" aria-live="polite">
+            <div>
+              <div class="est-title-row">
+                <h3 class="est-space-name" id="est-name">드레스룸 집중 컨설팅</h3>
+                <span class="est-target" id="est-target">1인·신혼 가구 추천</span>
+              </div>
+
+              <div class="est-metrics">
+                <div class="est-metric">
+                  <span class="est-metric-k">예상 소요 시간</span>
+                  <span class="est-metric-v" id="est-time">약 4시간</span>
+                </div>
+                <div class="est-metric">
+                  <span class="est-metric-k">투입 컨설턴트</span>
+                  <span class="est-metric-v" id="est-team">전문 컨설턴트 2명</span>
+                </div>
+                <div class="est-metric">
+                  <span class="est-metric-k">정찰 컨설팅 비용</span>
+                  <span class="est-metric-v price" id="est-price">240,000원</span>
+                </div>
+                <div class="est-metric">
+                  <span class="est-metric-k">진행 방식</span>
+                  <span class="est-metric-v" id="est-mode">동행 분류 + 동선 재배치</span>
+                </div>
+              </div>
+
+              <p class="est-method-note" id="est-note">
+                계절별·착용 빈도별로 옷을 나누고, 아침 외출 동선에 맞춰 자주 입는 옷과 가방을 눈높이에 배치합니다.
+              </p>
+            </div>
+
+            <div class="est-details">
+              <h4>세부 진행 내용</h4>
+              <ul class="est-list" id="est-list"></ul>
+              <div class="est-prep">
+                <strong>방문 전 준비 사항</strong>
+                <span id="est-prep-text">미리 치워두실 필요 없습니다. 평소 생활하시는 모습 그대로 보여주셔야 실제 동선 문제를 정확히 찾을 수 있습니다.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Process -->
+    <section class="section process-section" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="chapter-tag">Chapter 03 · Method</span>
+          <h2 class="section-title" id="process-heading">비우기 → 분류 → 유지되는 수납 배치</h2>
+          <p class="section-lead">
+            보기 좋게 각만 잡는 일회성 정리가 아니라, 일주일 뒤에도 스스로 유지할 수 있는 3단계 구조로 진행합니다.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card">
+            <span class="process-num">01</span>
+            <h3>비우기 (기준 세우기)</h3>
+            <p>
+              무조건 버리라고 권하지 않습니다. 모든 물건을 한눈에 꺼내 확인한 뒤 ‘지금 쓰는 것 · 잠시 보류할 것 · 비울 것’으로 의뢰인의 속도에 맞춰 구분합니다.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <span class="process-num">02</span>
+            <h3>분류 (동선 재설계)</h3>
+            <p>
+              물건의 종류보다 ‘어디서, 얼마나 자주 쓰는지’를 기준으로 다시 묶습니다. 출근·요리·육아처럼 하루에 반복되는 동선에 맞춰 구역을 나눕니다.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <span class="process-num">03</span>
+            <h3>유지되는 수납 배치</h3>
+            <p>
+              서랍을 열었을 때 한 번에 보이고 10초 안에 제자리에 넣을 수 있도록 배치합니다. 가족 모두가 위치를 알 수 있게 깔끔한 라벨링으로 마무리합니다.
+            </p>
+          </article>
+        </div>
+
+        <div class="editorial-quote">
+          <blockquote>
+            “수납용품을 사들이기 전에, 지금 가진 서랍과 바구니로 먼저 자리를 만듭니다.”
+          </blockquote>
+          <span>— 단정 공간정리 기본 원칙</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & Inquiry -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-grid">
+          <div>
+            <span class="chapter-tag">Chapter 04 · Questions &amp; Contact</span>
+            <h2 class="section-title" id="faq-heading">상담 전 자주<br />여쭤보시는 이야기</h2>
+            <p class="section-lead">
+              집을 보여주는 일이 망설여지실 수 있다는 마음을 잘 압니다. 부담 없이 사진 3장부터 시작하실 수 있습니다.
+            </p>
+
+            <div class="inquiry-card" id="inquiry">
+              <h3>사진 상담 및 예약 안내 (가상 샘플)</h3>
+              <ul class="inquiry-steps">
+                <li><strong>1단계</strong> 정리가 필요한 공간 사진 2~3장 전송</li>
+                <li><strong>2단계</strong> 소요 시간·컨설턴트 수·정찰 비용 안내</li>
+                <li><strong>3단계</strong> 방문 일정 확정 및 당일 컨설팅 진행</li>
+              </ul>
+              <div class="inquiry-meta">
+                <div><span>가상 카카오톡 상담:</span> <strong>@danjeong_sample</strong></div>
+                <div><span>가상 문자 문의:</span> <strong>010-0000-0200</strong></div>
+                <div><span>운영 시간:</span> <strong>화–토 10:00 – 18:00 (일·월 휴무)</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>물건을 꼭 많이 버려야 하나요?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                그렇지 않습니다. 당장 결정하기 어려운 물건은 ‘보류 상자’에 따로 모아두고, 지금 자주 쓰는 물건부터 편안하게 쓸 수 있도록 자리를 먼저 잡아드립니다.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>수납 바구니나 정리함은 미리 사두어야 하나요?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                미리 구매하지 않으셔도 됩니다. 기존에 가지고 계신 바구니와 상자를 우선 활용하며, 꼭 필요한 규격이 있을 때만 컨설팅 후 추천 리스트를 드립니다.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>당일 내내 집에 함께 있어야 하나요?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                초반 ‘비우기·분류’ 단계(약 1시간~1시간 30분)는 물건의 사용 빈도를 확인하기 위해 함께해 주시는 것이 좋습니다. 이후 수납 배치 시간에는 편히 쉬시거나 외출하셔도 됩니다.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>정리 후 다시 어질러지면 어떻게 하나요?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                완료 후 구역별 배치도와 라벨링을 남겨드리며, 2주간 생활해 보신 뒤 불편한 동선이 생기면 메신저로 1회 무료 배치 피드백을 드립니다.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>정찰 비용 외에 현장에서 추가금이 생기나요?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                사전 사진 진단으로 확정된 정찰 비용 외에 현장 추가금은 발생하지 않습니다. 단, 당일 요청으로 구역을 추가하시는 경우에만 사전 안내 후 연장됩니다.
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">단정 공간정리 · danjeong</div>
+        <p class="footer-note">
+          본 페이지는 정리수납·공간 컨설팅 업종을 위한 <strong>가상 업체 샘플</strong>입니다.
+          기재된 상호, 정찰 비용, 연락처는 시연용 예시이며 실제 영업 중인 업체가 아닙니다.
+        </p>
+      </div>
+      <a class="footer-back" href="index.html">← 전체 샘플 목록으로</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const spaceData = {
+        dressroom: {
+          name: "드레스룸 집중 컨설팅",
+          target: "1인·신혼 가구 추천",
+          time: "약 4시간",
+          team: "전문 컨설턴트 2명",
+          price: "240,000원",
+          mode: "동행 분류 + 동선 재배치",
+          note: "계절별·착용 빈도별로 옷을 나누고, 아침 외출 동선에 맞춰 자주 입는 옷과 가방을 눈높이에 배치합니다.",
+          items: [
+            "옷장·시스템 행거 전체 의류 전수 확인 및 계절 구분",
+            "걸기 / 개기 기준 정립으로 세탁 후 정리 시간 단축",
+            "가방·모자·벨트·액세서리 출근 동선 맞춤 배치",
+            "계절 외 의류 보관함 라벨링 및 습기 관리 안내"
+          ],
+          prep: "미리 치워두실 필요 없습니다. 평소 생활하시는 모습 그대로 보여주셔야 실제 동선 문제를 정확히 찾을 수 있습니다."
+        },
+        kitchen: {
+          name: "주방·팬트리 컨설팅",
+          target: "신혼·요리가 잦은 가정 추천",
+          time: "약 4.5시간",
+          team: "전문 컨설턴트 2명",
+          price: "270,000원",
+          mode: "조리 동선 재설계 + 라벨링",
+          note: "개수대·가스레인지·냉장고 삼각 동선에 맞춰 식기와 조리도구를 재배치하고, 팬트리 재고가 한눈에 보이게 정돈합니다.",
+          items: [
+            "상·하부장 식기·냄비·프라이팬 사용 빈도별 재배치",
+            "팬트리 식재료·건어물·양념 유통기한 확인 및 카테고리 분류",
+            "일회용품·밀폐용기·행주 서랍 10초 수납 구조 설계",
+            "식재료 중복 구매를 줄이는 팬트리 라벨링 마무리"
+          ],
+          prep: "냉장고 내부 정리는 기본 범위 외 선택 항목입니다. 함께 원하시면 사전 사진 상담 시 말씀해 주세요."
+        },
+        kids: {
+          name: "아이방 성장 맞춤 컨설팅",
+          target: "영유아·초등 육아가정 추천",
+          time: "약 4시간",
+          team: "전문 컨설턴트 2명",
+          price: "250,000원",
+          mode: "아이 눈높이 수납 + 놀이·학습 분리",
+          note: "아이가 스스로 장난감을 꺼내고 제자리에 넣을 수 있는 높이로 수납을 낮추고, 놀이와 수면·학습 구역을 명확히 나눕니다.",
+          items: [
+            "연령에 맞지 않는 장난감·도서 구분 및 보류 구역 설정",
+            "아이 손이 닿는 낮은 선반 위주 장난감·교구 분류 배치",
+            "그림·문자 라벨링으로 아이 스스로 정리하는 습관 유도",
+            "아이 옷장 및 등원 준비물(가방·양말) 전용 구역 구성"
+          ],
+          prep: "아이가 애착을 가진 장난감은 절대 임의로 비우지 않습니다. 보호자님과 함께 보류 기준을 정합니다."
+        },
+        studio: {
+          name: "원룸 전체 통합 컨설팅",
+          target: "1인 가구 (전용 6~10평) 추천",
+          time: "약 5시간",
+          team: "전문 컨설턴트 2명",
+          price: "290,000원",
+          mode: "생활 구역 분리 + 수납 효율 극대화",
+          note: "좁은 원룸에서 침대·옷장·주방·책상이 섞여 답답한 문제를 해결하고, 물건이 바닥에 쌓이지 않는 수직 수납 구조를 만듭니다.",
+          items: [
+            "수면·옷 수납·식사·작업 구역의 시각적 동선 분리",
+            "붙박이장·주방 하부장·욕실 수납장 전체 통합 재배치",
+            "택배 상자·생활용품 재고·서류 전용 보관 자리 지정",
+            "퇴근 후 5분 만에 원상 복구되는 유지 체크리스트 제공"
+          ],
+          prep: "쓰레기봉투(일반·재활용)만 2~3장 준비해 주시면 분류 과정에서 바로 정돈하실 수 있습니다."
+        }
+      };
+
+      const buttons = document.querySelectorAll(".space-btn");
+      const estName = document.getElementById("est-name");
+      const estTarget = document.getElementById("est-target");
+      const estTime = document.getElementById("est-time");
+      const estTeam = document.getElementById("est-team");
+      const estPrice = document.getElementById("est-price");
+      const estMode = document.getElementById("est-mode");
+      const estNote = document.getElementById("est-note");
+      const estList = document.getElementById("est-list");
+      const estPrep = document.getElementById("est-prep-text");
+
+      function renderSpace(key) {
+        const d = spaceData[key];
+        if (!d) return;
+        buttons.forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.space === key));
+        });
+        estName.textContent = d.name;
+        estTarget.textContent = d.target;
+        estTime.textContent = d.time;
+        estTeam.textContent = d.team;
+        estPrice.textContent = d.price;
+        estMode.textContent = d.mode;
+        estNote.textContent = d.note;
+        estPrep.textContent = d.prep;
+        estList.innerHTML = d.items.map((item) => `<li>${item}</li>`).join("");
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => renderSpace(btn.dataset.space));
+      });
+
+      renderSpace("dressroom");
+    })();
+  </script>
+</body>
+</html>

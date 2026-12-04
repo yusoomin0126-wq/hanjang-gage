@@ -1,0 +1,1736 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>온정 홈케어 | 직영 팀 프리미엄 입주청소 (가상 업체 샘플)</title>
+  <meta name="description" content="현장 추가금 기준까지 사전 공개하는 직영 팀 입주청소, 온정 홈케어 가상 업체 샘플 페이지입니다." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <style>
+    :root {
+      --bg-page: #FFFFFF;
+      --bg-surface: #F2F4F6;
+      --bg-surface-alt: #E8EDF1;
+      --ink-primary: #182026;
+      --ink-secondary: #4A5763;
+      --ink-muted: #6E7C87;
+      --accent: #25506B;
+      --accent-dark: #19394D;
+      --accent-soft: #EBF2F6;
+      --border-hairline: #D4DCE2;
+      --border-strong: #182026;
+      --status-ok: #1D6145;
+      --status-ok-bg: #E7F3EE;
+      --status-opt: #7A4B16;
+      --status-opt-bg: #FBF1E4;
+      --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-display: "Space Grotesk", "Pretendard Variable", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --container-max: 1240px;
+      --radius-sharp: 2px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      word-break: keep-all;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Top Sample Banner */
+    .sample-bar {
+      background-color: var(--ink-primary);
+      color: var(--bg-page);
+      font-size: 13px;
+      border-bottom: 1px solid var(--ink-primary);
+    }
+
+    .sample-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 40px;
+      padding-block: 6px;
+    }
+
+    .sample-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.02em;
+    }
+
+    .sample-dot {
+      width: 7px;
+      height: 7px;
+      background-color: #7CC4E8;
+      display: inline-block;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--bg-surface);
+      padding: 4px 10px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: var(--radius-sharp);
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .back-link:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.55);
+    }
+
+    /* Swiss Spec Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .brand-en {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 0.06em;
+      color: var(--ink-primary);
+    }
+
+    .brand-ko {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      padding-left: 10px;
+      border-left: 1px solid var(--border-hairline);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .header-nav a {
+      padding-block: 6px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .header-nav a:hover {
+      color: var(--ink-primary);
+      border-bottom-color: var(--accent);
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 16px;
+      background-color: var(--accent);
+      color: var(--bg-page);
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: var(--radius-sharp);
+      transition: background-color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .header-cta:hover {
+      background-color: var(--accent-dark);
+    }
+
+    /* Hero: Swiss Spec Sheet Split */
+    .hero-section {
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    }
+
+    .hero-left {
+      padding: 48px 40px 44px 0;
+      border-right: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .spec-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .spec-kicker::before {
+      content: "";
+      width: 18px;
+      height: 2px;
+      background-color: var(--accent);
+    }
+
+    .hero-title {
+      margin: 16px 0 0;
+      font-size: clamp(32px, 4.1vw, 50px);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      color: var(--ink-primary);
+    }
+
+    .hero-title em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .hero-lead {
+      margin: 20px 0 0;
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      max-width: 500px;
+    }
+
+    .guarantee-box {
+      margin-top: 26px;
+      padding: 16px 18px;
+      background-color: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      font-size: 14px;
+      color: var(--ink-primary);
+    }
+
+    .guarantee-box strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+      color: var(--accent-dark);
+    }
+
+    .hero-specs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .hero-spec-cell {
+      padding: 16px 14px 16px 0;
+      border-right: 1px solid var(--border-hairline);
+    }
+
+    .hero-spec-cell:not(:first-child) {
+      padding-left: 14px;
+    }
+
+    .hero-spec-cell:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    .spec-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+      letter-spacing: 0.04em;
+    }
+
+    .spec-value {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    /* Right Hero: Live Calculator */
+    .hero-right {
+      padding: 40px 0 44px 40px;
+      background-color: var(--bg-page);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .calc-sheet {
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-surface);
+      border-radius: var(--radius-sharp);
+    }
+
+    .calc-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 20px;
+      background-color: var(--ink-primary);
+      color: var(--bg-page);
+    }
+
+    .calc-head-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .calc-head-code {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: #B8C7D3;
+      letter-spacing: 0.05em;
+    }
+
+    .calc-body {
+      padding: 20px;
+    }
+
+    .calc-step-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      margin-bottom: 10px;
+    }
+
+    .size-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .size-btn {
+      padding: 12px 8px;
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sharp);
+      text-align: center;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .size-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .size-btn[aria-pressed="true"] {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--bg-page);
+    }
+
+    .size-btn-main {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .size-btn-sub {
+      display: block;
+      font-size: 11px;
+      margin-top: 2px;
+      opacity: 0.8;
+    }
+
+    .calc-output {
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-hairline);
+      padding: 18px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .price-caption {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .price-amount {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3vw, 36px);
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+
+    .price-unit {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      margin-left: 4px;
+    }
+
+    .calc-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding-block: 14px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .metric-box {
+      background-color: var(--bg-surface);
+      padding: 10px 12px;
+    }
+
+    .metric-k {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .metric-v {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .calc-note {
+      margin: 12px 0 0;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+
+    .calc-actions {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .calc-cta {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 16px;
+      background-color: var(--ink-primary);
+      color: var(--bg-page);
+      font-size: 14px;
+      font-weight: 700;
+      border: 1px solid var(--ink-primary);
+      border-radius: var(--radius-sharp);
+      transition: background-color 0.18s ease;
+    }
+
+    .calc-cta:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .calc-sub-note {
+      margin: 10px 0 0;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    /* Wide Architectural Photo Band */
+    .photo-band {
+      padding-block: 44px;
+      border-bottom: 1px solid var(--border-hairline);
+      background-color: var(--bg-surface);
+    }
+
+    .arch-figure {
+      margin: 0;
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-page);
+    }
+
+    .arch-photo-wrap {
+      width: 100%;
+      aspect-ratio: 21 / 9;
+      overflow: hidden;
+      background-color: var(--bg-surface-alt);
+    }
+
+    .arch-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .arch-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 18px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .arch-caption-code {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    /* Section Header Pattern */
+    .section {
+      padding-block: 72px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 32px;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--ink-primary);
+    }
+
+    .section-num {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 6px;
+      letter-spacing: 0.05em;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.24;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+    }
+
+    .section-desc {
+      margin: 0;
+      max-width: 440px;
+      font-size: 15px;
+      color: var(--ink-secondary);
+    }
+
+    /* Interactive Checklist + Detail Photo */
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .room-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border: 1px solid var(--border-strong);
+      margin-bottom: 20px;
+    }
+
+    .room-tab {
+      padding: 13px 10px;
+      background-color: var(--bg-page);
+      border: none;
+      border-right: 1px solid var(--border-hairline);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .room-tab:last-child {
+      border-right: none;
+    }
+
+    .room-tab:hover {
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+    }
+
+    .room-tab[aria-selected="true"] {
+      background-color: var(--accent);
+      color: var(--bg-page);
+    }
+
+    .checklist-panel {
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-page);
+    }
+
+    .checklist-panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .checklist-panel-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .tag-included {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--status-ok);
+      background-color: var(--status-ok-bg);
+      padding: 3px 8px;
+    }
+
+    .checklist-rows {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .checklist-row {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      gap: 12px;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .checklist-row:last-child {
+      border-bottom: none;
+    }
+
+    .check-mark {
+      width: 22px;
+      height: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .check-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      margin: 0 0 4px;
+    }
+
+    .check-detail {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .detail-aside {
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-surface);
+    }
+
+    .detail-photo-wrap {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background-color: var(--bg-surface-alt);
+    }
+
+    .detail-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .protocol-box {
+      padding: 20px;
+    }
+
+    .protocol-title {
+      margin: 0 0 12px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .protocol-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .protocol-list li {
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .protocol-list li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    /* Transparent 2-Column Table */
+    .section-tint {
+      background-color: var(--bg-surface);
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .compare-card {
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-hairline);
+      border-top: 4px solid var(--accent);
+    }
+
+    .compare-card.optional {
+      border-top-color: var(--ink-primary);
+    }
+
+    .compare-head {
+      padding: 20px 22px;
+      border-bottom: 1px solid var(--border-hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .compare-head h3 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    .tag-optional {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--status-opt);
+      background-color: var(--status-opt-bg);
+      padding: 3px 8px;
+    }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .spec-table th,
+    .spec-table td {
+      padding: 13px 22px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-hairline);
+      vertical-align: top;
+    }
+
+    .spec-table tr:last-child th,
+    .spec-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .spec-table th {
+      width: 36%;
+      font-weight: 700;
+      color: var(--ink-primary);
+      background-color: #FAFBFD;
+    }
+
+    .spec-table td {
+      color: var(--ink-secondary);
+    }
+
+    .policy-banner {
+      margin-top: 24px;
+      padding: 18px 22px;
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    .policy-banner strong {
+      color: var(--accent-dark);
+    }
+
+    /* FAQ & Contact */
+    .faq-contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 40px;
+      align-items: start;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--border-strong);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      padding: 18px 4px;
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-plus {
+      font-family: var(--font-mono);
+      font-size: 18px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] .faq-plus::before {
+      content: "−";
+    }
+
+    .faq-plus::before {
+      content: "+";
+    }
+
+    .faq-answer {
+      padding: 0 4px 18px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.7;
+    }
+
+    .contact-sheet {
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-surface);
+      padding: 24px;
+    }
+
+    .contact-sheet h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .contact-sheet p {
+      margin: 0 0 18px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .selected-summary {
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-hairline);
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      font-size: 14px;
+    }
+
+    .selected-summary-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .contact-rows {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-hairline);
+      font-size: 14px;
+    }
+
+    .contact-row span {
+      color: var(--ink-muted);
+      font-size: 13px;
+    }
+
+    .contact-row strong {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--ink-primary);
+    }
+
+    .copy-btn {
+      width: 100%;
+      padding: 13px 16px;
+      background-color: var(--accent);
+      color: var(--bg-page);
+      border: none;
+      border-radius: var(--radius-sharp);
+      font-size: 14px;
+      font-weight: 700;
+      transition: background-color 0.18s ease;
+    }
+
+    .copy-btn:hover {
+      background-color: var(--accent-dark);
+    }
+
+    .copy-status {
+      margin: 10px 0 0;
+      min-height: 20px;
+      font-size: 13px;
+      color: var(--status-ok);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--ink-primary);
+      color: #C7D2DB;
+      padding-block: 36px;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--bg-page);
+      margin-bottom: 8px;
+    }
+
+    .footer-meta {
+      margin: 0;
+      line-height: 1.7;
+      max-width: 560px;
+    }
+
+    .footer-return {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: var(--bg-page);
+      font-weight: 600;
+      border-radius: var(--radius-sharp);
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .footer-return:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      border-color: var(--bg-page);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-left {
+        padding: 36px 0 32px;
+        border-right: none;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .hero-right {
+        padding: 32px 0 36px;
+      }
+
+      .checklist-grid,
+      .compare-grid,
+      .faq-contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-head {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .header-nav {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding-inline: 16px;
+      }
+
+      .sample-bar-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-block: 8px;
+      }
+
+      .hero-specs {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-spec-cell {
+        border-right: none;
+        border-bottom: 1px solid var(--border-hairline);
+        padding: 12px 0;
+      }
+
+      .hero-spec-cell:not(:first-child) {
+        padding-left: 0;
+      }
+
+      .hero-spec-cell:last-child {
+        border-bottom: none;
+      }
+
+      .size-tabs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .room-tabs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .room-tab:nth-child(2) {
+        border-right: none;
+      }
+
+      .room-tab:nth-child(1),
+      .room-tab:nth-child(2) {
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .arch-photo-wrap {
+        aspect-ratio: 16 / 10;
+      }
+
+      .arch-caption {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+      }
+
+      .spec-table th,
+      .spec-table td {
+        padding: 12px 14px;
+      }
+
+      .policy-banner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sample-bar">
+    <div class="container sample-bar-inner">
+      <div class="sample-badge">
+        <span class="sample-dot" aria-hidden="true"></span>
+        <span>가상 업체 샘플 · 생활(입주청소) 업종 예시 페이지</span>
+      </div>
+      <a class="back-link" href="index.html">← 전체 샘플 목록으로</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-en">ONJEONG</span>
+        <span class="brand-ko">온정 홈케어</span>
+      </a>
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <a href="#calculator">즉시 견적</a>
+        <a href="#checklist">공간별 범위</a>
+        <a href="#pricing-policy">추가금 기준</a>
+        <a href="#faq">FAQ · 문의</a>
+      </nav>
+      <a class="header-cta" href="#contact">일정 상담</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero: First-Screen Swiss Spec + Interactive Calculator -->
+    <section class="hero-section" id="calculator" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <div>
+              <span class="spec-kicker">DIRECT TEAM · STANDARD SPEC 01</span>
+              <h1 class="hero-title" id="hero-heading">
+                현장 추가금 기준까지<br />
+                <em>먼저 공개하는</em><br />
+                직영 입주청소
+              </h1>
+              <p class="hero-lead">
+                하청 배정 없이 본사 교육을 마친 직영 팀이 직접 투입됩니다.
+                전화 문의를 기다리지 않아도 오른쪽 계산기에서 평수별 기준가와 투입 인원, 소요 시간을 2초 안에 확인하실 수 있습니다.
+              </p>
+              <div class="guarantee-box">
+                <strong>현장 추가금 기준 사전 공개 원칙</strong>
+                기본 범위를 벗어나는 특수 오염·옵션 항목은 작업 전 현장 사진과 단가표를 함께 안내하며, 고객 동의 없이는 어떤 추가 작업도 진행하지 않습니다.
+              </div>
+            </div>
+
+            <div class="hero-specs" aria-label="핵심 운영 기준">
+              <div class="hero-spec-cell">
+                <span class="spec-label">01 / TEAM</span>
+                <span class="spec-value">100% 본사 직영 팀</span>
+              </div>
+              <div class="hero-spec-cell">
+                <span class="spec-label">02 / BILLING</span>
+                <span class="spec-value">검수 완료 후 후불 정산</span>
+              </div>
+              <div class="hero-spec-cell">
+                <span class="spec-label">03 / FOLLOW-UP</span>
+                <span class="spec-value">입주 전 미흡 구역 재방문</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="calc-sheet" role="region" aria-label="평수별 즉시 견적 계산기">
+              <div class="calc-head">
+                <h2 class="calc-head-title">평수별 즉시 견적 계산기</h2>
+                <span class="calc-head-code">UNIT: KRW / VAT 별도</span>
+              </div>
+              <div class="calc-body">
+                <div class="calc-step-label">
+                  <span>공급 평형을 선택하세요</span>
+                  <span class="mono" id="calc-code">SPEC: OJ-24</span>
+                </div>
+
+                <div class="size-tabs" role="group" aria-label="평수 선택">
+                  <button type="button" class="size-btn" data-size="studio" aria-pressed="false">
+                    <span class="size-btn-main">원룸</span>
+                    <span class="size-btn-sub">전용 6~9평</span>
+                  </button>
+                  <button type="button" class="size-btn" data-size="p18" aria-pressed="false">
+                    <span class="size-btn-main">18평</span>
+                    <span class="size-btn-sub">투룸·소형</span>
+                  </button>
+                  <button type="button" class="size-btn" data-size="p24" aria-pressed="true">
+                    <span class="size-btn-main">24평</span>
+                    <span class="size-btn-sub">표준 아파트</span>
+                  </button>
+                  <button type="button" class="size-btn" data-size="p32" aria-pressed="false">
+                    <span class="size-btn-main">32평</span>
+                    <span class="size-btn-sub">중형 아파트</span>
+                  </button>
+                </div>
+
+                <div class="calc-output" aria-live="polite">
+                  <div class="price-row">
+                    <span class="price-caption" id="calc-label">24평형 기준 정찰가</span>
+                    <div class="tabular">
+                      <span class="price-amount" id="calc-price">320,000</span><span class="price-unit">원</span>
+                    </div>
+                  </div>
+
+                  <div class="calc-metrics">
+                    <div class="metric-box">
+                      <span class="metric-k">CREW / 투입 인원</span>
+                      <span class="metric-v" id="calc-crew">직영 팀원 3명</span>
+                    </div>
+                    <div class="metric-box">
+                      <span class="metric-k">DURATION / 예상 소요</span>
+                      <span class="metric-v" id="calc-time">약 4.5 ~ 5시간</span>
+                    </div>
+                  </div>
+
+                  <p class="calc-note" id="calc-note">
+                    방 3개 · 욕실 2개 · 주방 · 베란다(내창) 기준입니다. 비확장 구조나 복층 여부는 상담 시 확인해 드립니다.
+                  </p>
+                </div>
+
+                <div class="calc-actions">
+                  <a class="calc-cta" id="calc-cta-btn" href="#contact">24평 기준으로 일정 문의하기 →</a>
+                </div>
+                <p class="calc-sub-note">※ 빈집 입주·이사청소 기준이며, 거주 중 청소는 별도 상담이 필요합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wide Architectural Photo Band -->
+    <section class="photo-band" aria-label="입주청소 마감 기준 사진">
+      <div class="container">
+        <figure class="arch-figure">
+          <div class="arch-photo-wrap">
+            <img src="img/living-hero.jpg" alt="입주청소 마감 후 채광이 드는 정돈된 거실과 창가 공간" />
+          </div>
+          <figcaption class="arch-caption">
+            <span>입주 전 빈 공간의 건축 분진·보양지 잔여물·창틀 미세먼지를 표준 공정표대로 제거한 마감 기준입니다.</span>
+            <span class="arch-caption-code">FIG 01 · FINISH STANDARD</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Interactive Room Checklist + Detail Photo -->
+    <section class="section" id="checklist" aria-labelledby="checklist-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">SECTION 02 · SCOPE MATRIX</span>
+            <h2 class="section-title" id="checklist-heading">공간별 청소 범위 체크리스트</h2>
+          </div>
+          <p class="section-desc">
+            구역마다 어떤 부품까지 탈거하고 세척하는지 표준 공정표를 투명하게 공개합니다.
+          </p>
+        </div>
+
+        <div class="checklist-grid">
+          <div>
+            <div class="room-tabs" role="tablist" aria-label="청소 공간 선택">
+              <button type="button" class="room-tab" role="tab" id="tab-kitchen" aria-selected="true" data-room="kitchen">주방</button>
+              <button type="button" class="room-tab" role="tab" id="tab-bath" aria-selected="false" data-room="bath">욕실</button>
+              <button type="button" class="room-tab" role="tab" id="tab-window" aria-selected="false" data-room="window">창틀·베란다</button>
+              <button type="button" class="room-tab" role="tab" id="tab-room" aria-selected="false" data-room="room">방·거실</button>
+            </div>
+
+            <div class="checklist-panel" role="tabpanel" id="checklist-panel" aria-live="polite">
+              <div class="checklist-panel-head">
+                <h3 class="checklist-panel-title" id="room-panel-title">주방 표준 공정 (기본 포함)</h3>
+                <span class="tag-included">STANDARD INCLUDED</span>
+              </div>
+              <ul class="checklist-rows" id="room-checklist"></ul>
+            </div>
+          </div>
+
+          <aside class="detail-aside">
+            <div class="detail-photo-wrap">
+              <img src="img/living-detail.jpg" alt="수전과 배수구, 틈새까지 정밀하게 마감한 디테일 관리 모습" />
+            </div>
+            <div class="protocol-box">
+              <h3 class="protocol-title">온정 직영 팀 위생 프로토콜</h3>
+              <ul class="protocol-list">
+                <li><strong>구역별 걸레 색상 분리</strong> — 주방·욕실·방 걸레를 혼용하지 않습니다.</li>
+                <li><strong>표면 소재별 약품 구분</strong> — 인조대리석·무광 도장·스테인리스 손상을 방지합니다.</li>
+                <li><strong>종료 30분 전 검수 안내</strong> — 고객님과 함께 체크리스트를 보며 현장을 확인합니다.</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Column Transparent Table -->
+    <section class="section section-tint" id="pricing-policy" aria-labelledby="policy-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">SECTION 03 · TRANSPARENT TERMS</span>
+            <h2 class="section-title" id="policy-heading">기본 포함 vs 사전 합의 추가 항목</h2>
+          </div>
+          <p class="section-desc">
+            현장에서 갑작스럽게 비용이 올라가는 일을 없애기 위해 포함 범위와 추가 기준을 나란히 정리했습니다.
+          </p>
+        </div>
+
+        <div class="compare-grid">
+          <div class="compare-card">
+            <div class="compare-head">
+              <h3>기본 포함 항목</h3>
+              <span class="tag-included">추가금 0원</span>
+            </div>
+            <table class="spec-table">
+              <tbody>
+                <tr>
+                  <th scope="row">주방 전체</th>
+                  <td>상·하부장 내외부, 걸레받이 탈거, 후드 망 기름때 제거, 싱크볼·배수구 세척</td>
+                </tr>
+                <tr>
+                  <th scope="row">욕실 전체</th>
+                  <td>타일 줄눈·유리 부스 물때, 환풍기 커버, 변기·세면대·배수트랩 분리 세척</td>
+                </tr>
+                <tr>
+                  <th scope="row">내창·창틀</th>
+                  <td>실내 유리창, 창틀 레일 분진 흡입 및 습식 마감, 방충망 먼지 제거</td>
+                </tr>
+                <tr>
+                  <th scope="row">방·거실·현관</th>
+                  <td>천장 몰딩, 벽면 분진, 전등 커버(탈거 가능형), 스위치·콘센트, 신발장 선반</td>
+                </tr>
+                <tr>
+                  <th scope="row">마감 검수</th>
+                  <td>전 구역 피톤치드 분사(요청 시 기본 제공) 및 체크리스트 동반 확인</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="compare-card optional">
+            <div class="compare-head">
+              <h3>사전 합의 추가 항목</h3>
+              <span class="tag-optional">사전 동의 필수</span>
+            </div>
+            <table class="spec-table">
+              <tbody>
+                <tr>
+                  <th scope="row">외창 유리 작업</th>
+                  <td>안전상 고층 외벽은 제외하며, 전용 장비 접근 가능 구역만 사전 협의</td>
+                </tr>
+                <tr>
+                  <th scope="row">심화 곰팡이·니코틴</th>
+                  <td>일반 세척으로 제거되지 않는 벽면 곰팡이 박리 또는 흡연 세대 탈취 공정</td>
+                </tr>
+                <tr>
+                  <th scope="row">스티커·시트지 제거</th>
+                  <td>창문 단열 뽁뽁이 경화 자국, 벽면 대면적 시트지·본드 자국 박리</td>
+                </tr>
+                <tr>
+                  <th scope="row">가전 내부 분해</th>
+                  <td>빌트인 냉장고·오븐·에어컨·세탁기 내부 완전 분해 세척</td>
+                </tr>
+                <tr>
+                  <th scope="row">잔여 폐기물 정리</th>
+                  <td>이전 거주자 짐·대형 공사 자재가 남아 있는 경우(빈집 기준 초과)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="policy-banner">
+          <div>
+            <strong>현장 사전 합의 원칙:</strong> 추가 항목이 발견되면 작업 시작 전 담당 팀장이 사진과 단가를 안내해 드립니다. 원하지 않으시면 기본 공정만 정찰가로 진행합니다.
+          </div>
+          <span class="mono" style="color: var(--accent); font-weight: 600; white-space: nowrap;">NO SURPRISE FEE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & Contact -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-num">SECTION 04 · FAQ &amp; INQUIRY</span>
+            <h2 class="section-title" id="faq-heading">자주 묻는 질문 및 일정 문의</h2>
+          </div>
+          <p class="section-desc">
+            예약 전 가장 많이 확인하시는 정산 방식, 검수, A/S 기준을 정리했습니다.
+          </p>
+        </div>
+
+        <div class="faq-contact-grid">
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>결제는 언제, 어떻게 진행하나요?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                일정 확정을 위한 소액 예약금 안내 후, 잔금은 청소가 모두 끝나고 고객님께서 현장을 직접 검수하신 뒤 후불로 정산합니다. 현금영수증 및 세금계산서 발행이 가능합니다.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>청소 중 현장에 계속 있어야 하나요?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                아니요. 시작 시 비밀번호나 출입 방법만 공유해 주시면 되며, 종료 30~40분 전에 미리 연락드립니다. 직접 방문이 어려우신 경우 구역별 완료 사진과 영상으로 비대면 검수를 진행합니다.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>미흡한 부분이 있으면 A/S가 가능한가요?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                현장 검수 시 바로 보완해 드리며, 입주 짐이 들어오기 전(청소 완료 후 3일 이내) 미흡한 구역을 사진으로 접수해 주시면 일정 조율 후 재방문 보완을 진행합니다.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>주차나 수도·전기가 안 되는 신축 현장도 가능한가요?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                청소 장비와 스팀·습식 세척을 위해 수도와 전기가 연결되어 있어야 합니다. 관리사무소 사전 점검 일정과 겹치지 않는지 예약 전 확인을 권장드립니다.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>예약 날짜 변경이나 취소 규정은 어떻게 되나요?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                작업일 기준 3일 전까지는 일정 변경 및 예약금 전액 환불이 가능합니다. 직영 팀 스케줄이 배정되는 2일 전부터는 위약금 기준이 적용됩니다.
+              </div>
+            </details>
+          </div>
+
+          <aside class="contact-sheet" id="contact" aria-label="상담 및 문의 안내">
+            <h3>일정 및 견적 상담 (가상 샘플)</h3>
+            <p>
+              선택하신 평형과 희망 날짜, 지역(구·동)을 알려주시면 30분 내로 직영 팀 배정 가능 여부를 안내해 드립니다.
+            </p>
+
+            <div class="selected-summary">
+              <span class="selected-summary-label">SELECTED SPEC</span>
+              <strong id="contact-selected">24평 (표준 아파트) · 기준가 320,000원 · 직영 3명</strong>
+            </div>
+
+            <div class="contact-rows">
+              <div class="contact-row">
+                <span>가상 상담 전화</span>
+                <strong>02-0000-0100</strong>
+              </div>
+              <div class="contact-row">
+                <span>가상 카카오톡 채널</span>
+                <strong>@onjeong_sample</strong>
+              </div>
+              <div class="contact-row">
+                <span>상담 가능 시간</span>
+                <strong>평일·토 09:00 – 19:00</strong>
+              </div>
+              <div class="contact-row">
+                <span>서비스 권역</span>
+                <strong>서울 전 지역 · 경기 수도권</strong>
+              </div>
+            </div>
+
+            <button type="button" class="copy-btn" id="copy-inquiry-btn">선택한 평형 문의 양식 복사하기</button>
+            <p class="copy-status" id="copy-status" aria-live="polite"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">ONJEONG HOME CARE · 온정 홈케어</div>
+        <p class="footer-meta">
+          본 페이지는 소상공인 원페이지 홈페이지 제작 예시를 보여드리기 위한 <strong>가상 업체 샘플</strong>입니다.
+          표기된 상호, 가격표, 연락처는 실제 영업 중인 업체 정보가 아니며, 실제 제작 시 의뢰 업체의 기준에 맞춰 구성됩니다.
+        </p>
+      </div>
+      <a class="footer-return" href="index.html">← 전체 샘플 목록으로 돌아가기</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const sizeData = {
+        studio: {
+          code: "SPEC: OJ-08",
+          label: "원룸 (전용 6~9평) 기준 정찰가",
+          price: "180,000",
+          crew: "직영 팀원 2명",
+          time: "약 3시간",
+          note: "원룸·오피스텔 단층 기준입니다. 주방·욕실·빌트인 수납장·내창 창틀이 모두 포함됩니다.",
+          summary: "원룸 (전용 6~9평) · 기준가 180,000원 · 직영 2명",
+          cta: "원룸 기준으로 일정 문의하기 →"
+        },
+        p18: {
+          code: "SPEC: OJ-18",
+          label: "18평형 (투룸·소형) 기준 정찰가",
+          price: "250,000",
+          crew: "직영 팀원 3명",
+          time: "약 4시간",
+          note: "방 2개 · 욕실 1개 · 주방 · 베란다(내창) 기준입니다. 구축 빌라·소형 아파트 모두 동일 적용됩니다.",
+          summary: "18평형 (투룸·소형) · 기준가 250,000원 · 직영 3명",
+          cta: "18평 기준으로 일정 문의하기 →"
+        },
+        p24: {
+          code: "SPEC: OJ-24",
+          label: "24평형 (표준 아파트) 기준 정찰가",
+          price: "320,000",
+          crew: "직영 팀원 3명",
+          time: "약 4.5 ~ 5시간",
+          note: "방 3개 · 욕실 2개 · 주방 · 베란다(내창) 기준입니다. 비확장 구조나 복층 여부는 상담 시 확인해 드립니다.",
+          summary: "24평형 (표준 아파트) · 기준가 320,000원 · 직영 3명",
+          cta: "24평 기준으로 일정 문의하기 →"
+        },
+        p32: {
+          code: "SPEC: OJ-32",
+          label: "32평형 (중형 아파트) 기준 정찰가",
+          price: "410,000",
+          crew: "직영 팀원 4명",
+          time: "약 5.5 ~ 6시간",
+          note: "방 3~4개 · 욕실 2개 · 주방·팬트리 · 다용도실 기준입니다. 드레스룸 시스템 행거 분진까지 포함합니다.",
+          summary: "32평형 (중형 아파트) · 기준가 410,000원 · 직영 4명",
+          cta: "32평 기준으로 일정 문의하기 →"
+        }
+      };
+
+      const sizeButtons = document.querySelectorAll(".size-btn");
+      const calcCode = document.getElementById("calc-code");
+      const calcLabel = document.getElementById("calc-label");
+      const calcPrice = document.getElementById("calc-price");
+      const calcCrew = document.getElementById("calc-crew");
+      const calcTime = document.getElementById("calc-time");
+      const calcNote = document.getElementById("calc-note");
+      const calcCtaBtn = document.getElementById("calc-cta-btn");
+      const contactSelected = document.getElementById("contact-selected");
+
+      let currentSizeKey = "p24";
+
+      function renderSize(key) {
+        const d = sizeData[key];
+        if (!d) return;
+        currentSizeKey = key;
+        sizeButtons.forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.size === key));
+        });
+        calcCode.textContent = d.code;
+        calcLabel.textContent = d.label;
+        calcPrice.textContent = d.price;
+        calcCrew.textContent = d.crew;
+        calcTime.textContent = d.time;
+        calcNote.textContent = d.note;
+        calcCtaBtn.textContent = d.cta;
+        contactSelected.textContent = d.summary;
+      }
+
+      sizeButtons.forEach((btn) => {
+        btn.addEventListener("click", () => renderSize(btn.dataset.size));
+      });
+
+      const roomData = {
+        kitchen: {
+          title: "주방 표준 공정 (기본 포함)",
+          items: [
+            { title: "상·하부장 내외부 및 경첩 틈새", detail: "서랍장 탈거 후 레일 분진 흡입, 상판 인조대리석 전용 중성 세정" },
+            { title: "레인지후드 필터망·기름때 제거", detail: "필터망 분리 침지 세척 및 후드 외관·벽면 타일 기름막 제거" },
+            { title: "싱크볼·수전·배수구 살균 마감", detail: "수전 물때 제거, 배수트랩 분리 세척 후 고온 스팀 마무리" },
+            { title: "하부장 걸레받이 탈거 청소", detail: "탈거 가능한 걸레받이 안쪽 건축 먼지·이물질 흡입 및 습식 청소" }
+          ]
+        },
+        bath: {
+          title: "욕실 표준 공정 (기본 포함)",
+          items: [
+            { title: "벽면·바닥 타일 및 줄눈 세척", detail: "비누 찌꺼기·물때 제거, 실리콘 틈새 및 유리 파티션 투명도 복원" },
+            { title: "환풍기 커버·배수구 트랩 분리", detail: "천장 환풍기 커버 먼지 세척, 바닥 배수구 거름망·트랩 분리 세정" },
+            { title: "변기·세면대·욕실장 내외부", detail: "변기 틈새·수전 하단 물때 제거 및 거울·수납장 선반 건식 마감" },
+            { title: "천장·문틀 습기 먼지 제거", detail: "욕실 천장 돔과 문틀 상단 결로 먼지 제거 후 환기 건조" }
+          ]
+        },
+        window: {
+          title: "창틀·베란다 표준 공정 (기본 포함)",
+          items: [
+            { title: "창틀 레일 분진 흡입 및 틈새 세척", detail: "산업용 청소기로 모래·시멘트 가루 1차 흡입 후 전용 브러시 습식 마감" },
+            { title: "실내 유리창 및 방충망 먼지 제거", detail: "내창 유리 양면 스퀴지 마감, 방충망 틈새 먼지 털기 및 닦기" },
+            { title: "베란다·다용도실 바닥 및 배수구", detail: "타일 바닥 물청소, 세탁기 자리 배수구·벽면 수도꼭지 정리" },
+            { title: "보일러실·실외기실 진입 가능 구역", detail: "안전하게 접근 가능한 바닥 분진 및 벽면 거미줄·먼지 제거" }
+          ]
+        },
+        room: {
+          title: "방·거실·현관 표준 공정 (기본 포함)",
+          items: [
+            { title: "천장 몰딩·벽면·전등 커버", detail: "도배 풀 자국·미세 분진 제거, 탈거 가능한 조명 커버 내부 벌레·먼지 청소" },
+            { title: "붙박이장·드레스룸·신발장", detail: "선반 분리 후 내부·레일·문짝 상단까지 건습식 병행 마감" },
+            { title: "방문·문틀·걸레받이·스위치", detail: "손자국과 도장 분진이 쌓이는 문틀 상단·경첩·콘센트 커버 세정" },
+            { title: "바닥 전체 흡입 및 마루 전용 마감", detail: "강마루·장판 소재에 맞춘 저수분 마감으로 물 자국 없이 마무리" }
+          ]
+        }
+      };
+
+      const roomTabs = document.querySelectorAll(".room-tab");
+      const roomPanelTitle = document.getElementById("room-panel-title");
+      const roomChecklist = document.getElementById("room-checklist");
+
+      function renderRoom(key) {
+        const d = roomData[key];
+        if (!d) return;
+        roomTabs.forEach((tab) => {
+          tab.setAttribute("aria-selected", String(tab.dataset.room === key));
+        });
+        roomPanelTitle.textContent = d.title;
+        roomChecklist.innerHTML = d.items
+          .map(
+            (item, idx) => `
+            <li class="checklist-row">
+              <span class="check-mark" aria-hidden="true">0${idx + 1}</span>
+              <div>
+                <h4 class="check-title">${item.title}</h4>
+                <p class="check-detail">${item.detail}</p>
+              </div>
+            </li>`
+          )
+          .join("");
+      }
+
+      roomTabs.forEach((tab) => {
+        tab.addEventListener("click", () => renderRoom(tab.dataset.room));
+      });
+
+      renderRoom("kitchen");
+
+      const copyBtn = document.getElementById("copy-inquiry-btn");
+      const copyStatus = document.getElementById("copy-status");
+      copyBtn.addEventListener("click", async () => {
+        const d = sizeData[currentSizeKey];
+        const text = `[온정 홈케어 입주청소 문의]\n- 선택 평형: ${d.summary}\n- 희망 날짜: \n- 지역(구/동): \n- 특이사항(확장/복층 등): `;
+        try {
+          await navigator.clipboard.writeText(text);
+          copyStatus.textContent = "문의 양식이 복사되었습니다. 채팅창에 붙여넣어 사용해 보세요.";
+        } catch (err) {
+          copyStatus.textContent = "선택 기준: " + d.summary + " (브라우저 정책으로 자동 복사가 제한되었습니다.)";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

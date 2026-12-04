@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>포근 펫살롱 | 1인 예약제 스트레스 프리 반려견 미용 (가상 업체 샘플)</title>
+  <meta name="description" content="유리창 너머로 보이는 1:1 오픈 미용실, 드라이룸 미사용 스트레스 프리 반려견 미용실 포근 펫살롱 가상 업체 샘플입니다." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" />
+  <style>
+    :root {
+      --bg-cream: #FCF8EF;
+      --bg-linen: #F3ECDC;
+      --bg-card: #FFFDF8;
+      --ink-navy: #1E2A38;
+      --ink-muted: #556270;
+      --accent-honey: #C07F2E;
+      --accent-honey-dark: #9D641D;
+      --accent-soft: #F6E8CE;
+      --border-soft: #E5DAC6;
+      --border-warm: #D5C5AA;
+      --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display-ko: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display-en: "Fraunces", Georgia, serif;
+      --container-max: 1140px;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-pill: 999px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-cream);
+      color: var(--ink-navy);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.68;
+      word-break: keep-all;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid var(--accent-honey);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    /* Top Notice */
+    .sample-ribbon {
+      background-color: var(--ink-navy);
+      color: var(--bg-cream);
+      font-size: 13px;
+    }
+
+    .sample-ribbon-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 40px;
+      padding-block: 6px;
+    }
+
+    .sample-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sample-pill::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--accent-honey);
+    }
+
+    .ribbon-back {
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(252, 248, 239, 0.3);
+      font-weight: 500;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .ribbon-back:hover {
+      background-color: rgba(252, 248, 239, 0.12);
+      border-color: var(--bg-cream);
+    }
+
+    /* Boutique Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background-color: rgba(252, 248, 239, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 70px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 9px;
+    }
+
+    .brand-ko {
+      font-family: var(--font-display-ko);
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      color: var(--ink-navy);
+    }
+
+    .brand-en {
+      font-family: var(--font-display-en);
+      font-size: 15px;
+      color: var(--accent-honey);
+      font-weight: 500;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .header-nav a {
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .header-nav a:hover {
+      background-color: var(--bg-linen);
+      color: var(--ink-navy);
+    }
+
+    .header-cta {
+      padding: 10px 18px;
+      background-color: var(--accent-honey);
+      color: #FFFFFF;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 600;
+      transition: background-color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .header-cta:hover {
+      background-color: var(--accent-honey-dark);
+    }
+
+    /* Hero: Soft-Craft Rounded Editorial */
+    .hero {
+      padding-block: 56px 76px;
+    }
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background-color: var(--accent-soft);
+      color: var(--accent-honey-dark);
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-family: var(--font-display-ko);
+      font-size: clamp(32px, 4.1vw, 48px);
+      line-height: 1.22;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      color: var(--ink-navy);
+    }
+
+    .hero-title span {
+      color: var(--accent-honey);
+    }
+
+    .hero-desc {
+      margin: 20px 0 0;
+      font-size: 17px;
+      color: var(--ink-muted);
+      max-width: 490px;
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-honey {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      background-color: var(--ink-navy);
+      color: var(--bg-cream);
+      border-radius: var(--radius-pill);
+      font-size: 15px;
+      font-weight: 600;
+      transition: background-color 0.18s ease;
+    }
+
+    .btn-honey:hover {
+      background-color: var(--accent-honey);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 22px;
+      border: 1px solid var(--border-warm);
+      background-color: var(--bg-card);
+      color: var(--ink-navy);
+      border-radius: var(--radius-pill);
+      font-size: 15px;
+      font-weight: 600;
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink-navy);
+      background-color: var(--bg-linen);
+    }
+
+    .hero-badges {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .mini-badge {
+      padding: 8px 14px;
+      background-color: var(--bg-linen);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-navy);
+    }
+
+    /* Warm Framed Portrait */
+    .portrait-wrap {
+      background-color: var(--bg-linen);
+      border: 1px solid var(--border-soft);
+      border-radius: 32px;
+      padding: 16px;
+    }
+
+    .portrait-frame {
+      border-radius: 22px;
+      overflow: hidden;
+      aspect-ratio: 4 / 4.3;
+      background-color: var(--accent-soft);
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .portrait-caption {
+      margin-top: 14px;
+      padding-inline: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .portrait-caption-en {
+      font-family: var(--font-display-en);
+      color: var(--accent-honey-dark);
+      font-weight: 500;
+    }
+
+    /* Section Commons */
+    .section {
+      padding-block: 76px;
+    }
+
+    .section-linen {
+      background-color: var(--bg-linen);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .section-head-center {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 38px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-family: var(--font-display-en);
+      font-size: 15px;
+      color: var(--accent-honey);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      margin: 0 0 12px;
+      font-family: var(--font-display-ko);
+      font-size: clamp(26px, 3.2vw, 36px);
+      line-height: 1.26;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+    }
+
+    .section-desc {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    /* Interactive Weight Price Table */
+    .weight-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .weight-btn {
+      padding: 12px 22px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-pill);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-navy);
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+
+    .weight-btn:hover {
+      border-color: var(--accent-honey);
+      color: var(--accent-honey-dark);
+    }
+
+    .weight-btn[aria-pressed="true"] {
+      background-color: var(--ink-navy);
+      border-color: var(--ink-navy);
+      color: var(--bg-cream);
+    }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .price-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .price-card.featured {
+      border-color: var(--accent-honey);
+      box-shadow: 0 10px 28px rgba(30, 42, 56, 0.06);
+    }
+
+    .service-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-linen);
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+
+    .price-card.featured .service-badge {
+      background-color: var(--accent-soft);
+      color: var(--accent-honey-dark);
+    }
+
+    .service-name {
+      margin: 0 0 8px;
+      font-family: var(--font-display-ko);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+
+    .service-detail {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    .service-bottom {
+      padding-top: 16px;
+      border-top: 1px dashed var(--border-soft);
+    }
+
+    .service-price {
+      font-family: var(--font-display-en);
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--ink-navy);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.2;
+    }
+
+    .service-price span {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 600;
+      margin-left: 2px;
+    }
+
+    .service-time {
+      margin-top: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent-honey-dark);
+    }
+
+    .price-footnote {
+      margin-top: 22px;
+      padding: 18px 22px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .price-footnote strong {
+      color: var(--ink-navy);
+    }
+
+    /* 3 Principles */
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .principle-card {
+      background-color: var(--bg-linen);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 30px 24px;
+    }
+
+    .principle-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      color: var(--accent-honey);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .principle-card h3 {
+      margin: 0 0 10px;
+      font-family: var(--font-display-ko);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .principle-card p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+      line-height: 1.75;
+    }
+
+    /* FAQ & Location */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .faq-head {
+      margin-bottom: 22px;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 0 20px;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      padding-block: 18px;
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      cursor: pointer;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-toggle {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: var(--bg-linen);
+      color: var(--accent-honey-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .faq-toggle::before {
+      content: "+";
+    }
+
+    .faq-item[open] .faq-toggle::before {
+      content: "−";
+    }
+
+    .faq-body {
+      padding-bottom: 18px;
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.75;
+    }
+
+    .location-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+    }
+
+    .location-card h3 {
+      margin: 0 0 8px;
+      font-family: var(--font-display-ko);
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .location-sub {
+      margin: 0 0 20px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .info-rows {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .info-row {
+      padding: 12px 14px;
+      background-color: var(--bg-cream);
+      border-radius: 12px;
+      font-size: 14px;
+    }
+
+    .info-row span {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-honey-dark);
+      margin-bottom: 2px;
+    }
+
+    .info-row strong {
+      color: var(--ink-navy);
+      font-weight: 600;
+    }
+
+    .booking-tip {
+      padding: 16px;
+      background-color: var(--accent-soft);
+      border-radius: 14px;
+      font-size: 13px;
+      color: var(--ink-navy);
+      line-height: 1.65;
+    }
+
+    .booking-tip strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--accent-honey-dark);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--ink-navy);
+      color: #D2DAE2;
+      padding-block: 38px;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display-ko);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--bg-cream);
+      margin-bottom: 6px;
+    }
+
+    .footer-note {
+      margin: 0;
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    .footer-link {
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(252, 248, 239, 0.35);
+      color: var(--bg-cream);
+      font-weight: 600;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .footer-link:hover {
+      background-color: rgba(252, 248, 239, 0.12);
+      border-color: var(--bg-cream);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-layout,
+      .principles-grid,
+      .bottom-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .price-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .header-nav {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding-inline: 16px;
+      }
+
+      .sample-ribbon-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero {
+        padding-block: 36px 52px;
+      }
+
+      .section {
+        padding-block: 56px;
+      }
+
+      .price-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .weight-tabs {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .weight-btn {
+        padding: 11px 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sample-ribbon">
+    <div class="container sample-ribbon-inner">
+      <span class="sample-pill">가상 업체 샘플 · 생활(반려견 미용) 업종 예시 페이지</span>
+      <a class="ribbon-back" href="index.html">← 전체 샘플 목록으로</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-ko">포근 펫살롱</span>
+        <span class="brand-en">pogeun</span>
+      </a>
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <a href="#pricing">체중별 가격표</a>
+        <a href="#principles">3가지 원칙</a>
+        <a href="#faq">첫 방문 FAQ</a>
+        <a href="#location">위치 · 예약</a>
+      </nav>
+      <a class="header-cta" href="#location">예약 안내</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero: Soft-Craft Editorial -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-layout">
+          <div>
+            <span class="hero-tag">1인 예약제 · 스트레스 프리 펫살롱</span>
+            <h1 class="hero-title" id="hero-heading">
+              유리창 너머로 보이는<br />
+              <span>1:1 오픈 미용실</span>
+            </h1>
+            <p class="hero-desc">
+              낯선 개 짖음도, 좁은 대기장도 없는 조용한 공간입니다.
+              한 타임에 오직 한 아이만 맞아 천천히 냄새를 맡고 교감하며,
+              미용이 무서운 기억이 되지 않도록 서두르지 않습니다.
+            </p>
+            <div class="hero-actions">
+              <a class="btn-honey" href="#pricing">체중별 정찰가 확인하기</a>
+              <a class="btn-outline" href="#principles">3가지 운영 원칙 보기</a>
+            </div>
+            <div class="hero-badges" aria-label="핵심 운영 특징">
+              <span class="mini-badge">드라이룸 미사용</span>
+              <span class="mini-badge">1타임 1아이 전담</span>
+              <span class="mini-badge">전면 통유리 오픈</span>
+            </div>
+          </div>
+
+          <figure class="portrait-wrap" style="margin: 0;">
+            <div class="portrait-frame">
+              <img src="img/living-pet.jpg" alt="따뜻하고 차분한 분위기의 펫살롱에서 편안하게 앉아 있는 반려견" />
+            </div>
+            <figcaption class="portrait-caption">
+              <span>아이의 속도에 맞춰 쉬어가며 진행하는 1:1 케어</span>
+              <span class="portrait-caption-en">Stress-Free Care</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Weight-Based Price Table -->
+    <section class="section section-linen" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="section-kicker">Transparent Menu</span>
+          <h2 class="section-title" id="pricing-heading">체중별 미용 정찰 가격표</h2>
+          <p class="section-desc">
+            아이의 체중 구간을 선택하면 목욕부터 스포팅·가위컷까지 정찰 가격과 예상 소요 시간이 즉시 전환됩니다.
+          </p>
+        </div>
+
+        <div class="weight-tabs" role="group" aria-label="반려견 체중 구간 선택">
+          <button type="button" class="weight-btn" data-weight="w3" aria-pressed="true">3kg 이하</button>
+          <button type="button" class="weight-btn" data-weight="w5" aria-pressed="false">5kg 이하</button>
+          <button type="button" class="weight-btn" data-weight="w7" aria-pressed="false">7kg 이하</button>
+          <button type="button" class="weight-btn" data-weight="w10" aria-pressed="false">10kg 이하</button>
+        </div>
+
+        <div class="price-grid" id="price-grid" aria-live="polite"></div>
+
+        <div class="price-footnote">
+          <div>
+            <strong>사전 안내 추가 기준:</strong> 이중모·특수견(비숑·포메 등), 심한 엉킴 풀기, 노령견 휴식 추가 시 미용 시작 전 보호자님께 미리 안내합니다.
+          </div>
+          <span id="weight-ref" style="font-weight: 600; color: var(--accent-honey-dark);">예시 견종: 말티즈·요크셔·소형 푸들</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Principles -->
+    <section class="section" id="principles" aria-labelledby="principles-heading">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="section-kicker">Our 3 Promises</span>
+          <h2 class="section-title" id="principles-heading">강아지가 무서워하지 않는 3가지 원칙</h2>
+          <p class="section-desc">
+            예쁜 스타일보다 먼저, 아이가 미용실 문을 열고 들어올 때 꼬리를 흔들 수 있는 환경을 지킵니다.
+          </p>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card">
+            <div class="principle-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9.59 4.59A2 2 0 1 1 11 8H2" />
+                <path d="M12.59 19.41A2 2 0 1 0 14 16H2" />
+                <path d="M17.73 7.73A2.5 2.5 0 1 1 19.5 12H2" />
+              </svg>
+            </div>
+            <h3>드라이룸 미사용</h3>
+            <p>
+              밀폐된 드라이룸에 가두지 않습니다. 소음이 적은 핸드 드라이어로 아이의 표정과 체온을 살피며 처음부터 끝까지 직접 말립니다.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </div>
+            <h3>1타임 1아이 전담</h3>
+            <p>
+              다른 강아지와 마주치며 짖거나 긴장하지 않도록, 예약된 시간 동안 살롱 전체를 오직 한 아이만 사용합니다.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="3" />
+                <line x1="12" y1="4" x2="12" y2="20" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+              </svg>
+            </div>
+            <h3>전면 통유리 오픈</h3>
+            <p>
+              보호자님이 언제든 아이의 모습을 편안하게 지켜보실 수 있도록, 목욕부터 컷 마무리까지 모든 과정을 통유리 너머로 투명하게 엽니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- First-Visit FAQ & Location -->
+    <section class="section section-linen" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="bottom-grid">
+          <div>
+            <div class="faq-head">
+              <span class="section-kicker">First Visit Guide</span>
+              <h2 class="section-title" id="faq-heading">첫 방문 자주 묻는 질문</h2>
+            </div>
+
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>
+                  <span>첫 방문 아이는 적응 시간을 따로 가지나요?</span>
+                  <span class="faq-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-body">
+                  네, 첫 방문 시에는 예약 시간보다 10분 정도 여유를 두고 아이가 살롱 바닥 냄새를 맡고 미용사와 인사하는 적응 시간을 먼저 갖습니다.
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>
+                  <span>미용하는 동안 보호자가 기다려도 되나요?</span>
+                  <span class="faq-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-body">
+                  유리창 바깥쪽에서 아이의 모습을 확인하실 수 있습니다. 다만 보호자님이 시야에 보이면 오히려 흥분하거나 테이블에서 뛰어내리려는 아이의 경우, 잠깐 근처에서 기다려 주시는 것이 더 안전합니다.
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>
+                  <span>노령견이나 미용 트라우마가 있는 아이도 가능한가요?</span>
+                  <span class="faq-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-body">
+                  가능합니다. 10살 이상 노령견이나 예민한 아이는 예쁜 스타일보다 관절 부담을 줄이고 스트레스를 최소화하는 방향으로 쉬어가며 진행합니다. 예약 시 아이의 건강 상태를 꼭 알려주세요.
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>
+                  <span>예방접종 기준과 당일 컨디션 안내가 궁금해요.</span>
+                  <span class="faq-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-body">
+                  어린 강아지는 5차 기본 접종 완료 2주 후부터 방문을 권장합니다. 당일 구토·설사·기력 저하가 있거나 수술 직후라면 아이를 위해 일정을 편하게 미뤄주세요.
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>
+                  <span>예약 변경이나 취소는 언제까지 가능한가요?</span>
+                  <span class="faq-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-body">
+                  1인 예약제로 한 타임에 한 아이만 받기 때문에, 일정 변경은 최소 24시간 전까지 연락 부탁드립니다.
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <aside class="location-card" id="location" aria-label="살롱 위치 및 예약 안내">
+            <h3>위치 및 예약 안내 (가상 샘플)</h3>
+            <p class="location-sub">
+              조용한 골목 1층에 자리한 전면 통유리 오픈 살롱입니다.
+            </p>
+
+            <div class="info-rows">
+              <div class="info-row">
+                <span>가상 주소</span>
+                <strong>서울시 마포구 연남로 00길 00, 1층 포근 펫살롱</strong>
+              </div>
+              <div class="info-row">
+                <span>운영 시간</span>
+                <strong>수–일 10:00 – 19:00 (매주 월·화 휴무)</strong>
+              </div>
+              <div class="info-row">
+                <span>가상 예약 채널</span>
+                <strong>카카오톡 @pogeun_sample · 문자 010-0000-0300</strong>
+              </div>
+              <div class="info-row">
+                <span>주차 안내</span>
+                <strong>매장 앞 1대 정차 가능 (픽업·드롭 시 편리)</strong>
+              </div>
+            </div>
+
+            <div class="booking-tip">
+              <strong>문자·카카오톡 예약 양식</strong>
+              1인 미용 중에는 전화 연결이 어렵습니다. 아래 내용을 남겨주시면 시술 후 순차적으로 답변드립니다.<br />
+              · 견종 / 체중 / 나이<br />
+              · 원하시는 미용 (목욕·위생 / 클리핑 / 가위컷)<br />
+              · 희망 날짜와 시간대 / 특이사항(노령·예민 등)
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">포근 펫살롱 · pogeun pet salon</div>
+        <p class="footer-note">
+          본 페이지는 반려견 미용실 원페이지 홈페이지 예시를 위한 <strong>가상 업체 샘플</strong>입니다.
+          표기된 주소, 가격표, 연락처는 시연용 예시이며 실제 영업 중인 매장이 아닙니다.
+        </p>
+      </div>
+      <a class="footer-link" href="index.html">← 전체 샘플 목록으로</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const priceData = {
+        w3: {
+          ref: "예시 견종: 말티즈 · 요크셔 · 토이푸들 · 치와와",
+          services: [
+            {
+              badge: "BASIC",
+              name: "목욕 + 위생미용",
+              detail: "저자극 샴푸 목욕, 발바닥·배·항문·눈앞 정리, 발톱, 귀 청소",
+              price: "35,000",
+              time: "예상 소요 약 1시간",
+              featured: false
+            },
+            {
+              badge: "PARTIAL",
+              name: "부분미용 + 목욕",
+              detail: "목욕·위생 전체 + 얼굴 컷 또는 발등·다리 라인 정리",
+              price: "45,000",
+              time: "예상 소요 약 1시간 20분",
+              featured: false
+            },
+            {
+              badge: "CLIPPING",
+              name: "전체 클리핑",
+              detail: "원하는 길이 기계 컷 + 얼굴 컷 + 목욕·위생 전체 포함",
+              price: "55,000",
+              time: "예상 소요 약 1시간 40분",
+              featured: false
+            },
+            {
+              badge: "SIGNATURE",
+              name: "스포팅 / 전체 가위컷",
+              detail: "체형 맞춤 가위컷 + 저자극 보습 스파 목욕 + 위생 전체",
+              price: "75,000",
+              time: "예상 소요 약 2시간 10분",
+              featured: true
+            }
+          ]
+        },
+        w5: {
+          ref: "예시 견종: 말티푸 · 비숑(소형) · 포메라니안 · 시츄",
+          services: [
+            {
+              badge: "BASIC",
+              name: "목욕 + 위생미용",
+              detail: "저자극 샴푸 목욕, 발바닥·배·항문·눈앞 정리, 발톱, 귀 청소",
+              price: "40,000",
+              time: "예상 소요 약 1시간 10분",
+              featured: false
+            },
+            {
+              badge: "PARTIAL",
+              name: "부분미용 + 목욕",
+              detail: "목욕·위생 전체 + 얼굴 컷 또는 발등·다리 라인 정리",
+              price: "52,000",
+              time: "예상 소요 약 1시간 30분",
+              featured: false
+            },
+            {
+              badge: "CLIPPING",
+              name: "전체 클리핑",
+              detail: "원하는 길이 기계 컷 + 얼굴 컷 + 목욕·위생 전체 포함",
+              price: "65,000",
+              time: "예상 소요 약 2시간",
+              featured: false
+            },
+            {
+              badge: "SIGNATURE",
+              name: "스포팅 / 전체 가위컷",
+              detail: "체형 맞춤 가위컷 + 저자극 보습 스파 목욕 + 위생 전체",
+              price: "85,000",
+              time: "예상 소요 약 2시간 30분",
+              featured: true
+            }
+          ]
+        },
+        w7: {
+          ref: "예시 견종: 비숑 · 꼬똥 · 미니어처 푸들 · 슈나우저",
+          services: [
+            {
+              badge: "BASIC",
+              name: "목욕 + 위생미용",
+              detail: "저자극 샴푸 목욕, 발바닥·배·항문·눈앞 정리, 발톱, 귀 청소",
+              price: "48,000",
+              time: "예상 소요 약 1시간 20분",
+              featured: false
+            },
+            {
+              badge: "PARTIAL",
+              name: "부분미용 + 목욕",
+              detail: "목욕·위생 전체 + 얼굴 컷 또는 발등·다리 라인 정리",
+              price: "60,000",
+              time: "예상 소요 약 1시간 40분",
+              featured: false
+            },
+            {
+              badge: "CLIPPING",
+              name: "전체 클리핑",
+              detail: "원하는 길이 기계 컷 + 얼굴 컷 + 목욕·위생 전체 포함",
+              price: "75,000",
+              time: "예상 소요 약 2시간 10분",
+              featured: false
+            },
+            {
+              badge: "SIGNATURE",
+              name: "스포팅 / 전체 가위컷",
+              detail: "체형 맞춤 가위컷 + 저자극 보습 스파 목욕 + 위생 전체",
+              price: "98,000",
+              time: "예상 소요 약 2시간 45분",
+              featured: true
+            }
+          ]
+        },
+        w10: {
+          ref: "예시 견종: 코카스파니엘 · 중형 푸들 · 믹스견(10kg 이하)",
+          services: [
+            {
+              badge: "BASIC",
+              name: "목욕 + 위생미용",
+              detail: "저자극 샴푸 목욕, 발바닥·배·항문·눈앞 정리, 발톱, 귀 청소",
+              price: "58,000",
+              time: "예상 소요 약 1시간 30분",
+              featured: false
+            },
+            {
+              badge: "PARTIAL",
+              name: "부분미용 + 목욕",
+              detail: "목욕·위생 전체 + 얼굴 컷 또는 발등·다리 라인 정리",
+              price: "72,000",
+              time: "예상 소요 약 1시간 50분",
+              featured: false
+            },
+            {
+              badge: "CLIPPING",
+              name: "전체 클리핑",
+              detail: "원하는 길이 기계 컷 + 얼굴 컷 + 목욕·위생 전체 포함",
+              price: "88,000",
+              time: "예상 소요 약 2시간 20분",
+              featured: false
+            },
+            {
+              badge: "SIGNATURE",
+              name: "스포팅 / 전체 가위컷",
+              detail: "체형 맞춤 가위컷 + 저자극 보습 스파 목욕 + 위생 전체",
+              price: "115,000",
+              time: "예상 소요 약 3시간",
+              featured: true
+            }
+          ]
+        }
+      };
+
+      const weightBtns = document.querySelectorAll(".weight-btn");
+      const priceGrid = document.getElementById("price-grid");
+      const weightRef = document.getElementById("weight-ref");
+
+      function renderWeight(key) {
+        const d = priceData[key];
+        if (!d) return;
+        weightBtns.forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.weight === key));
+        });
+        weightRef.textContent = d.ref;
+        priceGrid.innerHTML = d.services
+          .map(
+            (svc) => `
+            <article class="price-card${svc.featured ? " featured" : ""}">
+              <div>
+                <span class="service-badge">${svc.badge}</span>
+                <h3 class="service-name">${svc.name}</h3>
+                <p class="service-detail">${svc.detail}</p>
+              </div>
+              <div class="service-bottom">
+                <div class="service-price">${svc.price}<span>원</span></div>
+                <div class="service-time">${svc.time}</div>
+              </div>
+            </article>`
+          )
+          .join("");
+      }
+
+      weightBtns.forEach((btn) => {
+        btn.addEventListener("click", () => renderWeight(btn.dataset.weight));
+      });
+
+      renderWeight("w3");
+    })();
+  </script>
+</body>
+</html>
